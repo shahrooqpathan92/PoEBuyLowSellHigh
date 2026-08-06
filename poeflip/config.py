@@ -101,6 +101,12 @@ class Settings(BaseSettings):
 
     host: str = "127.0.0.1"
     port: int = 8080
+
+    # Set both to require a login. Only meaningful when the dashboard is
+    # reachable from outside this machine; see is_publicly_bound.
+    auth_user: str = "poeflip"
+    auth_password: str | None = None
+
     mock: bool = False
     fixtures_dir: Path = DEFAULT_FIXTURES_DIR
     cache_dir: Path = Path(".cache")
@@ -125,6 +131,11 @@ class Settings(BaseSettings):
     @property
     def contact_is_placeholder(self) -> bool:
         return self.contact_email == "anonymous@example.com"
+
+    @property
+    def is_publicly_bound(self) -> bool:
+        """True when the dashboard listens on more than the loopback interface."""
+        return self.host not in ("127.0.0.1", "localhost", "::1")
 
 
 def load_settings(config_path: str | Path | None = None, **overrides: Any) -> Settings:

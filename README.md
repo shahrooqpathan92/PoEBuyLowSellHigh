@@ -108,6 +108,73 @@ Useful knobs: `top_n` (breadth of live verification vs freshness),
 `budget_chaos` (the trade size margins assume), `min_unit_value` /
 `max_unit_value` (ignore dust, or anything above your bankroll).
 
+## Deploying it
+
+Running it on a server instead of your own machine works, with two caveats
+worth knowing before you start.
+
+**Your requests come from a datacenter IP.** poe.ninja sits behind Cloudflare
+and GGG rate limits by IP. Cloud provider IP ranges get challenged or blocked
+more often than home connections. If the dashboard shows a persistent poe.ninja
+error banner after deploying, this is the likely cause, and the fix is to run it
+somewhere with a residential IP instead.
+
+**Set a password.** The dashboard has no access control unless you give it one,
+and a deployed URL is reachable by anyone who finds it:
+
+```bash
+POEFLIP_AUTH_USER=you POEFLIP_AUTH_PASSWORD=something-long
+```
+
+It logs a warning if you bind it publicly without one. Your POESESSID, if you
+set it, stays server-side and is never sent to the browser — but it is still a
+credential sitting on a host, so decide whether you want it there at all. The
+tool works without it, just with a smaller rate-limit budget.
+
+### Fly.io
+
+A `Dockerfile` and `fly.toml` are included. From a checkout:
+
+```bash
+fly launch --no-deploy          # claims an app name, rewrites fly.toml
+fly secrets set \
+    POEFLIP_CONTACT_EMAIL=you@example.com \
+    POEFLIP_AUTH_USER=you \
+    POEFLIP_AUTH_PASSWORD=something-long
+fly deploy
+fly open
+```
+
+The `fly.toml` deliberately sets `auto_stop_machines = false` and
+`min_machines_running = 1`. This app is not request-driven — it runs background
+scan and verification loops — so a machine that suspends between visits stops
+collecting data, and every page load would show a cold, empty table. It also
+pins a single machine: a second would double the trade-API request rate from the
+same egress IP while each instance tracked its own budget, which is how you get
+throttled.
+
+`/api/health` is exempt from authentication so platform probes can reach it. It
+reports process liveness only, deliberately not market-data health, so a
+poe.ninja outage doesn't make the platform restart a working app.
+
+### Anywhere else that runs a container
+
+Any host that keeps a process running works — Railway, a small VPS, a home
+server or Raspberry Pi. Avoid anything that scales to zero, for the reason
+above.
+
+```bash
+docker build -t poeflip .
+docker run -d --restart unless-stopped -p 8080:8080 \
+    -e POEFLIP_CONTACT_EMAIL=you@example.com \
+    -e POEFLIP_AUTH_USER=you \
+    -e POEFLIP_AUTH_PASSWORD=something-long \
+    --name poeflip poeflip
+```
+
+A home server is the better choice if you hit Cloudflare trouble, since it gives
+you a residential IP.
+
 ### Offline demo
 
 ```bash

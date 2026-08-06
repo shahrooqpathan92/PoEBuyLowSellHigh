@@ -1,0 +1,43 @@
+# Fly.io deployment. Run `fly launch --no-deploy` once to claim an app name,
+# which rewrites the `app` line below, then `fly deploy`.
+
+app = "poeflip"
+primary_region = "iad"
+
+[build]
+
+[env]
+  POEFLIP_HOST = "0.0.0.0"
+  POEFLIP_PORT = "8080"
+  # Contact address for the API User-Agent. Change this to yours.
+  POEFLIP_CONTACT_EMAIL = "you@example.com"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+
+  # Both of these matter more than usual here. This app is not request-driven:
+  # it runs background scan and verification loops, so a machine that suspends
+  # between visits would stop collecting data and every page load would show a
+  # cold, empty table.
+  auto_stop_machines = false
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [http_service.http_options]
+    h2_backend = false
+
+# One machine only. A second would double the trade-API request rate from the
+# same egress IP while each instance tracked its own budget, which is how you
+# get the shared IP throttled.
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"
+
+[checks.health]
+  type = "http"
+  port = 8080
+  path = "/api/health"
+  interval = "30s"
+  timeout = "5s"
+  grace_period = "20s"
