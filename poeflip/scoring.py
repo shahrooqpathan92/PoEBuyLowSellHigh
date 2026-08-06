@@ -35,6 +35,13 @@ DEPTH_BAND = 0.10
 # Fewest listings for which the middle of the book is a meaningful reference.
 MIN_OFFERS_FOR_BAIT_CHECK = 5
 
+# Chaos of traded volume above which an item is unambiguously liquid. Roughly a
+# few hundred divine changing hands over poe.ninja's window.
+HEALTHY_VOLUME_CHAOS = 50_000.0
+
+# Past this, a reported spread says more about the data than the market.
+MAX_CREDIBLE_SPREAD = 0.5
+
 
 @dataclass(slots=True)
 class SideEstimate:
@@ -178,16 +185,23 @@ def grade_for(score: float, params: ScoringParams) -> str:
 def candidate_priority(line: NinjaLine) -> float:
     """Rank items for live verification: wide spread plus real volume wins.
 
-    Single-priced classes have no known spread, so they get a pessimistic proxy
-    that shrinks as their listing count grows -- thin markets are assumed to be
-    wide, which is usually true and self-corrects the moment we verify them.
+    Volume is chaos that actually changed hands, so it is evidence the item
+    trades rather than merely that someone listed it. Single-priced classes have
+    no known spread and get a pessimistic proxy that shrinks as volume grows --
+    quiet markets are assumed to be wide, which is usually true and self-corrects
+    the moment we verify them.
     """
     spread = line.paper_spread_pct
     if spread is None:
-        listings = max(line.listing_count, 1)
-        spread = min(0.15, 2.0 / math.sqrt(listings))
-    spread = max(0.0, min(spread, 2.0))
-    return spread * math.log1p(max(line.sample_count, 0))
+        traded = max(line.volume_units, 1.0)
+        spread = min(0.15, 20.0 / math.sqrt(traded))
+    # Clamped, not because wide spreads are uninteresting, but because past this
+    # point they stop discriminating: a cheap item quoted 1c against 2c reads as
+    # a 100% spread purely from chaos being an integer, and uncapped it would
+    # crowd genuine opportunities out of the verification queue.
+    spread = max(0.0, min(spread, MAX_CREDIBLE_SPREAD))
+    evidence = max(line.volume_chaos, 0.0) or float(max(line.sample_count, 0))
+    return spread * math.log1p(evidence)
 
 
 def _trend_component(change: float, p: ScoringParams) -> float:
@@ -200,8 +214,18 @@ def _trend_component(change: float, p: ScoringParams) -> float:
 
 
 def _data_quality_component(line: NinjaLine) -> float:
+    """How much evidence sits behind poe.ninja's reference price.
+
+    Traded volume is checked first because it is revealed demand; listing counts
+    only say how many people showed up wanting to trade, not that any of them
+    did.
+    """
+    if line.volume_chaos >= HEALTHY_VOLUME_CHAOS:
+        return 1.0
     if line.low_confidence:
         return 0.3
+    if line.volume_chaos >= HEALTHY_VOLUME_CHAOS / 5.0:
+        return 0.8
     if line.sample_count >= 30:
         return 1.0
     if line.sample_count >= 10:

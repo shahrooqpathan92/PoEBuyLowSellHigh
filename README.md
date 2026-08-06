@@ -18,8 +18,20 @@ Two tiers, because the two data sources have opposite strengths.
 **poe.ninja** is cheap to query and covers everything, but it is an average over
 the last few minutes and it cannot tell you who is standing there right now. It
 is used to sweep every bulk-tradeable class — currency, fragments, scarabs,
-essences, oils, fossils, delirium orbs and the rest — and nominate candidates,
-ranked by paper spread weighted by trading volume.
+essences, oils, fossils, delirium orbs, omens, tattoos and divination cards —
+and nominate candidates, ranked by paper spread weighted by traded volume.
+Around 780 items in a live league.
+
+It exposes two views, and the tool reads both. The *exchange* overview covers
+every class and reports how much chaos actually changed hands, plus each item's
+bulk-exchange trade id. The *stash currency* overview covers only currency and
+fragments but reports both sides of the pair, which is the only published source
+of a spread. The two are merged, with guards: a side backed by fewer than three
+listings is discarded rather than believed, and if the two endpoints disagree
+about an item's price by more than a third the spread is dropped entirely. Both
+guards exist because live data violated them — one Simulacrum listing at 40c
+against 465 listings bidding 4.4c would otherwise have shown up as a 790%
+margin at the top of the table.
 
 **The official trade API** shows the real order book, but it is rate limited, so
 it cannot sweep anything. It is spent on the top ~20 candidates, two requests
@@ -52,7 +64,11 @@ breakdown. Roughly:
 | Spread plausibility | 10 | A wide spread on a thin book is usually a mispricing |
 | Agreement with poe.ninja | 10 | Large drift means the item is repricing right now |
 | Price trend | 10 | Catching a falling knife is not a flip |
-| poe.ninja sample quality | 15 | How much evidence is behind the reference price |
+| poe.ninja sample quality | 15 | Chaos actually traded, falling back to listing counts |
+
+That last row leans on traded volume rather than listing counts wherever
+poe.ninja reports it. Volume is revealed demand: it says the item *did* sell,
+where a listing count only says somebody hoped it would.
 
 On top of the weighted score, hard caps apply. Fewer than three buyers caps the
 score at 40 no matter how good the margin looks. Anything not yet verified
@@ -75,7 +91,7 @@ POEFLIP_CONTACT_EMAIL=you@example.com python -m poeflip
 ```
 
 Then open <http://127.0.0.1:8080>. The current challenge league is detected
-automatically; override with `--league "Settlers"`.
+automatically; override with `--league "Allflame"`.
 
 The contact address goes in the `User-Agent` header. GGG asks API clients to
 identify themselves and can block anonymous traffic, so set a real one.
@@ -113,11 +129,17 @@ Useful knobs: `top_n` (breadth of live verification vs freshness),
 Running it on a server instead of your own machine works, with two caveats
 worth knowing before you start.
 
-**Your requests come from a datacenter IP.** poe.ninja sits behind Cloudflare
-and GGG rate limits by IP. Cloud provider IP ranges get challenged or blocked
-more often than home connections. If the dashboard shows a persistent poe.ninja
-error banner after deploying, this is the likely cause, and the fix is to run it
-somewhere with a residential IP instead.
+**GGG blocks the trade API from datacenter IPs.** This is measured, not
+theoretical. From a cloud host, `www.pathofexile.com/` and `/api/leagues` both
+return 200, while every `/api/trade/*` path returns GGG's own
+`{"error":{"code":6,"message":"Forbidden"}}`. poe.ninja works fine from the same
+address.
+
+That means a cloud deployment gets the scan tier and loses live verification
+entirely: every row stays marked `paper` and capped at grade C, which is most of
+the value gone. **Run it on a home machine** — a desktop that stays on, or a
+Raspberry Pi. A residential IP is the difference between the tool working and
+half of it working.
 
 **Set a password.** The dashboard has no access control unless you give it one,
 and a deployed URL is reachable by anyone who finds it:
@@ -131,9 +153,24 @@ set it, stays server-side and is never sent to the browser — but it is still a
 credential sitting on a host, so decide whether you want it there at all. The
 tool works without it, just with a smaller rate-limit budget.
 
-### Fly.io
+### A home machine (recommended)
 
-A `Dockerfile` and `fly.toml` are included. From a checkout:
+Any always-on box works, and this is the only way to get live verification,
+per the IP note above.
+
+```bash
+docker build -t poeflip .
+docker run -d --restart unless-stopped -p 8080:8080 \
+    -e POEFLIP_CONTACT_EMAIL=you@example.com \
+    -e POEFLIP_AUTH_USER=you \
+    -e POEFLIP_AUTH_PASSWORD=something-long \
+    --name poeflip poeflip
+```
+
+### Fly.io (scan tier only)
+
+Included for completeness, but expect the trade API to refuse it, leaving every
+row on paper data. A `Dockerfile` and `fly.toml` are provided. From a checkout:
 
 ```bash
 fly launch --no-deploy          # claims an app name, rewrites fly.toml
@@ -159,21 +196,10 @@ poe.ninja outage doesn't make the platform restart a working app.
 
 ### Anywhere else that runs a container
 
-Any host that keeps a process running works — Railway, a small VPS, a home
-server or Raspberry Pi. Avoid anything that scales to zero, for the reason
-above.
-
-```bash
-docker build -t poeflip .
-docker run -d --restart unless-stopped -p 8080:8080 \
-    -e POEFLIP_CONTACT_EMAIL=you@example.com \
-    -e POEFLIP_AUTH_USER=you \
-    -e POEFLIP_AUTH_PASSWORD=something-long \
-    --name poeflip poeflip
-```
-
-A home server is the better choice if you hit Cloudflare trouble, since it gives
-you a residential IP.
+Railway, a VPS, anything that keeps a process alive. Avoid hosts that scale
+to zero: the app runs background scan loops rather than serving on demand, so
+a suspended machine stops collecting and every page load shows a cold table.
+The same `docker run` command above applies.
 
 ### Offline demo
 
@@ -193,9 +219,16 @@ is what it costs to acquire the item, since the reverse would be free money.
 If it ever gets this wrong, everything inverts at once and it is obvious.
 
 Check Divine Orb on first run. Its buy price should be slightly above its sell
-price, and both should sit within a percent or two of the `Mid` column. If they
-look inverted, the log line `orientation swapped` records which convention the
-live API used — please open an issue with it.
+price, and both should sit near the `Mid` column. Against live data in Allflame
+this reads 187c ask against 175c bid on a 202c mid — a 7% spread, which is what
+a healthy, heavily-traded currency looks like. If it ever inverts, the log line
+`orientation swapped` records which convention the API used.
+
+Be sceptical of very large percentage margins on items worth only a few chaos.
+Chaos is an integer, so a 1c-versus-2c quote reads as a 100% spread without any
+real opportunity behind it. The scan deliberately caps how much such a spread
+can raise an item's verification priority, and the `paper` cap keeps it out of
+the top grades until a live order book confirms it.
 
 ## Development
 

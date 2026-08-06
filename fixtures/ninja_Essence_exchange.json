@@ -1,0 +1,419 @@
+{
+ "core": {
+  "items": [
+   {
+    "id": "chaos",
+    "name": "Chaos Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+    "category": "Currency",
+    "detailsId": "chaos-orb"
+   },
+   {
+    "id": "divine",
+    "name": "Divine Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+    "category": "Currency",
+    "detailsId": "divine-orb"
+   }
+  ],
+  "rates": {
+   "divine": 0.004918
+  },
+  "primary": "chaos",
+  "secondary": "divine"
+ },
+ "lines": [
+  {
+   "id": "essence-of-horror",
+   "primaryValue": 25.47,
+   "volumePrimaryValue": 101340,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.03926,
+   "sparkline": {
+    "totalChange": 2.88,
+    "data": [
+     3.83,
+     0.49,
+     -6.88,
+     -11.42,
+     -2.35,
+     1.2,
+     2.88
+    ]
+   }
+  },
+  {
+   "id": "essence-of-hysteria",
+   "primaryValue": 19.8,
+   "volumePrimaryValue": 46955,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.05051,
+   "sparkline": {
+    "totalChange": -0.7,
+    "data": [
+     3.31,
+     0.96,
+     -8.41,
+     -16.6,
+     -6.02,
+     -6.15,
+     -0.7
+    ]
+   }
+  },
+  {
+   "id": "deafening-essence-of-torment",
+   "primaryValue": 2.14,
+   "volumePrimaryValue": 22705,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.4663,
+   "sparkline": {
+    "totalChange": 17.26,
+    "data": [
+     10.93,
+     -0.39,
+     3.46,
+     -16.54,
+     2.72,
+     14.84,
+     17.26
+    ]
+   }
+  },
+  {
+   "id": "deafening-essence-of-misery",
+   "primaryValue": 2.16,
+   "volumePrimaryValue": 11130,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.4619,
+   "sparkline": {
+    "totalChange": 29.37,
+    "data": [
+     19.07,
+     9.91,
+     13.55,
+     -5.16,
+     11.8,
+     29.02,
+     29.37
+    ]
+   }
+  },
+  {
+   "id": "shrieking-essence-of-woe",
+   "primaryValue": 1.25,
+   "volumePrimaryValue": 1563,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.8006,
+   "sparkline": {
+    "totalChange": -24.79,
+    "data": [
+     -1.31,
+     -13.15,
+     -15.59,
+     -19.71,
+     0.79,
+     -3.25,
+     -24.79
+    ]
+   }
+  },
+  {
+   "id": "shrieking-essence-of-spite",
+   "primaryValue": 0.5223,
+   "volumePrimaryValue": 686.3,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.91,
+   "sparkline": {
+    "totalChange": -38.95,
+    "data": [
+     16.41,
+     -20.11,
+     -16.94,
+     -15.71,
+     -17.89,
+     -24.16,
+     -38.95
+    ]
+   }
+  },
+  {
+   "id": "shrieking-essence-of-hatred",
+   "primaryValue": 0.4391,
+   "volumePrimaryValue": 395.7,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 2.28,
+   "sparkline": {
+    "totalChange": -26.39,
+    "data": [
+     11.96,
+     -5.75,
+     -7.22,
+     -24.36,
+     -7.35,
+     -29.07,
+     -26.39
+    ]
+   }
+  },
+  {
+   "id": "screaming-essence-of-torment",
+   "primaryValue": 0.3456,
+   "volumePrimaryValue": 329.3,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 2.89,
+   "sparkline": {
+    "totalChange": -25.05,
+    "data": [
+     -5.59,
+     -14.93,
+     -2.77,
+     -25.4,
+     -21.6,
+     -34.71,
+     -25.05
+    ]
+   }
+  },
+  {
+   "id": "screaming-essence-of-suffering",
+   "primaryValue": 0.3659,
+   "volumePrimaryValue": 227.3,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 2.73,
+   "sparkline": {
+    "totalChange": -25.33,
+    "data": [
+     -15.8,
+     -16.05,
+     -13.74,
+     -22.33,
+     -33.69,
+     -35.47,
+     -25.33
+    ]
+   }
+  },
+  {
+   "id": "wailing-essence-of-rage",
+   "primaryValue": 0.5633,
+   "volumePrimaryValue": 129.8,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.78,
+   "sparkline": {
+    "totalChange": -47.87,
+    "data": [
+     -0.97,
+     38.21,
+     16.61,
+     -5.01,
+     -12.28,
+     30.66,
+     -47.87
+    ]
+   }
+  },
+  {
+   "id": "wailing-essence-of-loathing",
+   "primaryValue": 0.9344,
+   "volumePrimaryValue": 19.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.07,
+   "sparkline": {
+    "totalChange": -6.56,
+    "data": [
+     -38.23,
+     -28.44,
+     -8.32,
+     -63.29,
+     -31.35,
+     -20.13,
+     -6.56
+    ]
+   }
+  },
+  {
+   "id": "muttering-essence-of-woe",
+   "primaryValue": 1,
+   "volumePrimaryValue": 7.33,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1,
+   "sparkline": {
+    "totalChange": 72.66,
+    "data": [
+     199.3,
+     600.2,
+     129.7,
+     842.5,
+     623.6,
+     447.1,
+     72.66
+    ]
+   }
+  },
+  {
+   "id": "muttering-essence-of-contempt",
+   "primaryValue": 1.82,
+   "volumePrimaryValue": 3.33,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.55,
+   "sparkline": {
+    "totalChange": 9.28,
+    "data": [
+     -18.21,
+     -33.22,
+     -28.95,
+     14.87,
+     1.24,
+     41.68,
+     9.28
+    ]
+   }
+  },
+  {
+   "id": "weeping-essence-of-greed",
+   "primaryValue": 1,
+   "volumePrimaryValue": 1.33,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1,
+   "sparkline": {
+    "totalChange": 44.0,
+    "data": [
+     55.93,
+     17.91,
+     4.91,
+     44.0,
+     44.0,
+     44.0,
+     44.0
+    ]
+   }
+  },
+  {
+   "id": "weeping-essence-of-contempt",
+   "primaryValue": 1,
+   "volumePrimaryValue": 0.1667,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1,
+   "sparkline": {
+    "totalChange": 0,
+    "data": [
+     63.62,
+     5.0,
+     17.06,
+     17.06,
+     0,
+     47.62,
+     0
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "deafening-essence-of-misery",
+   "name": "Deafening Essence of Misery",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9NaXNlcnk3Iiwic2NhbGUiOjF9XQ/a86e9a3359/Misery7.png",
+   "category": "Essences",
+   "detailsId": "deafening-essence-of-misery"
+  },
+  {
+   "id": "deafening-essence-of-torment",
+   "name": "Deafening Essence of Torment",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Ub3JtZW50NyIsInNjYWxlIjoxfV0/4c9779fe15/Torment7.png",
+   "category": "Essences",
+   "detailsId": "deafening-essence-of-torment"
+  },
+  {
+   "id": "essence-of-horror",
+   "name": "Essence of Horror",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Ib3Jyb3IxIiwic2NhbGUiOjF9XQ/8be6722c5e/Horror1.png",
+   "category": "Essences",
+   "detailsId": "essence-of-horror"
+  },
+  {
+   "id": "essence-of-hysteria",
+   "name": "Essence of Hysteria",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9UZXJyb3IxIiwic2NhbGUiOjF9XQ/10ab1f6037/Terror1.png",
+   "category": "Essences",
+   "detailsId": "essence-of-hysteria"
+  },
+  {
+   "id": "screaming-essence-of-suffering",
+   "name": "Screaming Essence of Suffering",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9TdWZmZXJpbmc1Iiwic2NhbGUiOjF9XQ/08db350c33/Suffering5.png",
+   "category": "Essences",
+   "detailsId": "screaming-essence-of-suffering"
+  },
+  {
+   "id": "shrieking-essence-of-hatred",
+   "name": "Shrieking Essence of Hatred",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9IYXRyZWQ2Iiwic2NhbGUiOjF9XQ/f55a53e6f4/Hatred6.png",
+   "category": "Essences",
+   "detailsId": "shrieking-essence-of-hatred"
+  },
+  {
+   "id": "shrieking-essence-of-spite",
+   "name": "Shrieking Essence of Spite",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9TcGl0ZTYiLCJzY2FsZSI6MX1d/4afdf2e61f/Spite6.png",
+   "category": "Essences",
+   "detailsId": "shrieking-essence-of-spite"
+  },
+  {
+   "id": "wailing-essence-of-loathing",
+   "name": "Wailing Essence of Loathing",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Mb2F0aGluZzQiLCJzY2FsZSI6MX1d/77278edd37/Loathing4.png",
+   "category": "Essences",
+   "detailsId": "wailing-essence-of-loathing"
+  },
+  {
+   "id": "weeping-essence-of-contempt",
+   "name": "Weeping Essence of Contempt",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Db250ZW1wdDMiLCJzY2FsZSI6MX1d/843175cf8e/Contempt3.png",
+   "category": "Essences",
+   "detailsId": "weeping-essence-of-contempt"
+  },
+  {
+   "id": "muttering-essence-of-contempt",
+   "name": "Muttering Essence of Contempt",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Db250ZW1wdDIiLCJzY2FsZSI6MX1d/13a5416e7b/Contempt2.png",
+   "category": "Essences",
+   "detailsId": "muttering-essence-of-contempt"
+  },
+  {
+   "id": "muttering-essence-of-woe",
+   "name": "Muttering Essence of Woe",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Xb2UyIiwic2NhbGUiOjF9XQ/de9769c922/Woe2.png",
+   "category": "Essences",
+   "detailsId": "muttering-essence-of-woe"
+  },
+  {
+   "id": "screaming-essence-of-torment",
+   "name": "Screaming Essence of Torment",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Ub3JtZW50NSIsInNjYWxlIjoxfV0/46f5990204/Torment5.png",
+   "category": "Essences",
+   "detailsId": "screaming-essence-of-torment"
+  },
+  {
+   "id": "shrieking-essence-of-woe",
+   "name": "Shrieking Essence of Woe",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Xb2U2Iiwic2NhbGUiOjF9XQ/89ba32200e/Woe6.png",
+   "category": "Essences",
+   "detailsId": "shrieking-essence-of-woe"
+  },
+  {
+   "id": "wailing-essence-of-rage",
+   "name": "Wailing Essence of Rage",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9SYWdlNCIsInNjYWxlIjoxfV0/c5fa73b85f/Rage4.png",
+   "category": "Essences",
+   "detailsId": "wailing-essence-of-rage"
+  },
+  {
+   "id": "weeping-essence-of-greed",
+   "name": "Weeping Essence of Greed",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9HcmVlZDMiLCJzY2FsZSI6MX1d/4b4549da17/Greed3.png",
+   "category": "Essences",
+   "detailsId": "weeping-essence-of-greed"
+  }
+ ]
+}

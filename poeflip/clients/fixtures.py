@@ -18,8 +18,13 @@ from pathlib import Path
 from typing import Any
 
 from ..models import ExchangeOffer, ItemClass, League, LiveMarket, LiveSide, NinjaLine, PolicyState
-from ..static_data import normalize_name, parse_static_payload
-from .ninja import parse_currency_overview, parse_item_overview, parse_leagues
+from ..static_data import parse_static_payload
+from .ninja import (
+    merge_spread,
+    parse_exchange_overview,
+    parse_leagues,
+    parse_stash_currency_overview,
+)
 from .trade import ASK, BID, parse_exchange_side
 
 
@@ -37,17 +42,19 @@ class FixtureNinjaClient:
         self._dir = Path(fixtures_dir)
 
     async def get_leagues(self) -> list[League]:
-        payload = _load(self._dir / "getindexstate.json")
-        return parse_leagues(payload or {})
+        return parse_leagues(_load(self._dir / "ninja_leagues.json") or [])
 
     async def get_overview(self, league: str, item_class: ItemClass) -> list[NinjaLine]:
-        stem = f"{item_class.endpoint.value}_{item_class.value}.json"
-        payload = _load(self._dir / stem)
+        payload = _load(self._dir / f"ninja_{item_class.value}_exchange.json")
         if payload is None:
             return []
-        if item_class.two_sided:
-            return parse_currency_overview(payload, item_class)
-        return parse_item_overview(payload, item_class)
+        lines = parse_exchange_overview(payload, item_class)
+        if not item_class.two_sided:
+            return lines
+        stash = _load(self._dir / f"ninja_{item_class.value}_stash.json")
+        if stash is None:
+            return lines
+        return merge_spread(lines, parse_stash_currency_overview(stash, item_class))
 
     async def aclose(self) -> None:
         return None
@@ -63,28 +70,22 @@ class FixtureTradeClient:
         self._load_price_hints()
 
     def _load_price_hints(self) -> None:
-        """Learn each trade id's price and listing count from the ninja fixtures.
+        """Learn each trade id's price and traded volume from the ninja fixtures.
 
         Synthesized books need to agree with the prices the scan already
         reported, otherwise the agreement component of the score would flag
         every mock row as drifting.
         """
-        static = _load(self._dir / "trade_data_static.json") or {}
-        name_to_id = parse_static_payload(static)
         for item_class in ItemClass:
-            stem = f"{item_class.endpoint.value}_{item_class.value}.json"
-            payload = _load(self._dir / stem)
+            payload = _load(self._dir / f"ninja_{item_class.value}_exchange.json")
             if payload is None:
                 continue
-            lines = (
-                parse_currency_overview(payload, item_class)
-                if item_class.two_sided
-                else parse_item_overview(payload, item_class)
-            )
-            for line in lines:
-                trade_id = line.trade_id or name_to_id.get(normalize_name(line.name))
-                if trade_id:
-                    self._prices[trade_id] = (line.chaos_value, line.sample_count)
+            for line in parse_exchange_overview(payload, item_class):
+                if line.trade_id:
+                    # Depth scales with how much actually trades, so busy items
+                    # get thick books and obscure ones get thin ones.
+                    depth = max(1.0, line.volume_units)
+                    self._prices[line.trade_id] = (line.chaos_value, int(min(depth, 5000)))
 
     async def get_static_ids(self) -> dict[str, str]:
         return parse_static_payload(_load(self._dir / "trade_data_static.json") or {})

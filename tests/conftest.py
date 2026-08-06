@@ -9,6 +9,23 @@ from poeflip.config import Settings
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures"
 
+# Everything below is derived from the captured fixtures rather than hard-coded,
+# so recapturing them for a new league doesn't break every test that names a
+# league, a price, or an item.
+FIXTURE_LEAGUE = json.loads((FIXTURES / "ninja_leagues.json").read_text())[0]["name"]
+
+_CURRENCY = json.loads((FIXTURES / "ninja_Currency_exchange.json").read_text())
+DIVINE_CHAOS = next(
+    line["primaryValue"] for line in _CURRENCY["lines"] if line["id"] == "divine"
+)
+
+_SCARABS = sorted(
+    json.loads((FIXTURES / "ninja_Scarab_exchange.json").read_text())["lines"],
+    key=lambda line: line["volumePrimaryValue"],
+)
+QUIET_ID = _SCARABS[0]["id"]
+BUSY_ID = _SCARABS[-1]["id"]
+
 
 class FakeClock:
     """A clock that only moves when something sleeps.
@@ -54,6 +71,6 @@ def settings(tmp_path: Path) -> Settings:
         mock=True,
         fixtures_dir=FIXTURES,
         cache_dir=tmp_path / "cache",
-        league="Settlers",
+        league=FIXTURE_LEAGUE,
         contact_email="tests@example.com",
     )

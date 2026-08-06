@@ -1,0 +1,1044 @@
+{
+ "lines": [
+  {
+   "currencyTypeName": "Syndicate Medallion",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 260,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 27,
+    "value": 591.3,
+    "data_point_count": 1,
+    "includes_secondary": true,
+    "listing_count": 61
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 292.4,
+    "data": [
+     0,
+     9.37,
+     206.9,
+     221.4,
+     294.9,
+     236.0,
+     292.4
+    ]
+   },
+   "chaosEquivalent": 591.3,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 292.4,
+    "data": [
+     0,
+     9.37,
+     206.9,
+     221.4,
+     294.9,
+     236.0,
+     292.4
+    ]
+   },
+   "detailsId": "syndicate-medallion"
+  },
+  {
+   "currencyTypeName": "Valdo's Puzzle Box",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 236,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 266,
+    "value": 175.0,
+    "data_point_count": 1,
+    "includes_secondary": true,
+    "listing_count": 308
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 49.79,
+    "data": [
+     0,
+     8.48,
+     14.73,
+     19.86,
+     45.55,
+     47.09,
+     49.79
+    ]
+   },
+   "chaosEquivalent": 175.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": [
+     0,
+     0,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 49.79,
+    "data": [
+     0,
+     8.48,
+     14.73,
+     19.86,
+     45.55,
+     47.09,
+     49.79
+    ]
+   },
+   "detailsId": "valdos-puzzle-box"
+  },
+  {
+   "currencyTypeName": "Fragment of the Minotaur",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 42,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 43,
+    "value": 5.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 53
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 25,
+    "data": [
+     0,
+     0,
+     17.5,
+     25,
+     15,
+     25,
+     25
+    ]
+   },
+   "chaosEquivalent": 5.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 25,
+    "data": [
+     0,
+     0,
+     17.5,
+     25,
+     15,
+     25,
+     25
+    ]
+   },
+   "detailsId": "fragment-of-the-minotaur"
+  },
+  {
+   "currencyTypeName": "Fragment of Terror",
+   "pay": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 114,
+    "get_currency_id": 1,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 1,
+    "value": 0.05,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 1
+   },
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 114,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 30,
+    "value": 5.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 34
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 21.95,
+    "data": [
+     0,
+     36.59,
+     85.37,
+     21.95,
+     21.95,
+     21.95,
+     21.95
+    ]
+   },
+   "chaosEquivalent": 5.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     0,
+     0
+    ]
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 21.95,
+    "data": [
+     0,
+     36.59,
+     85.37,
+     21.95,
+     21.95,
+     21.95,
+     21.95
+    ]
+   },
+   "detailsId": "fragment-of-terror"
+  },
+  {
+   "currencyTypeName": "Synthesising Fragment",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 241,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 35,
+    "value": 5.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 41
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 21.95,
+    "data": [
+     0,
+     41.46,
+     21.95,
+     21.95,
+     21.95,
+     21.95,
+     21.95
+    ]
+   },
+   "chaosEquivalent": 5.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 21.95,
+    "data": [
+     0,
+     41.46,
+     21.95,
+     21.95,
+     21.95,
+     21.95,
+     21.95
+    ]
+   },
+   "detailsId": "synthesising-fragment"
+  },
+  {
+   "currencyTypeName": "Hivebrain Gland",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 269,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 97,
+    "value": 5.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 133
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 0,
+    "data": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "chaosEquivalent": 5.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 0,
+    "data": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "detailsId": "hivebrain-gland"
+  },
+  {
+   "currencyTypeName": "Traumatic Fragment",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 270,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 20,
+    "value": 5.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 22
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": -9.09,
+    "data": [
+     0,
+     83.64,
+     81.82,
+     81.82,
+     54.55,
+     -9.09,
+     -9.09
+    ]
+   },
+   "chaosEquivalent": 5.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": -9.09,
+    "data": [
+     0,
+     83.64,
+     81.82,
+     81.82,
+     54.55,
+     -9.09,
+     -9.09
+    ]
+   },
+   "detailsId": "traumatic-fragment"
+  },
+  {
+   "currencyTypeName": "Zorath's Eye of Authority",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 290,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 484,
+    "value": 4.44,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 896
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 48,
+    "data": [
+     0,
+     0,
+     33.33,
+     44.57,
+     38.63,
+     33.33,
+     48
+    ]
+   },
+   "chaosEquivalent": 4.44,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 48,
+    "data": [
+     0,
+     0,
+     33.33,
+     44.57,
+     38.63,
+     33.33,
+     48
+    ]
+   },
+   "detailsId": "zoraths-eye-of-authority"
+  },
+  {
+   "currencyTypeName": "Simulacrum",
+   "pay": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 128,
+    "get_currency_id": 1,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 1,
+    "value": 0.025,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 1
+   },
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 128,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 195,
+    "value": 4.4,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 465
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 18.92,
+    "data": [
+     0,
+     -5.41,
+     -10.81,
+     13.51,
+     8.11,
+     -10.81,
+     18.92
+    ]
+   },
+   "chaosEquivalent": 4.4,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     0,
+     0
+    ]
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 18.92,
+    "data": [
+     0,
+     -5.41,
+     -10.81,
+     13.51,
+     8.11,
+     -10.81,
+     18.92
+    ]
+   },
+   "detailsId": "simulacrum"
+  },
+  {
+   "currencyTypeName": "Timeless Templar Splinter",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 106,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 149,
+    "value": 4.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 237
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 100,
+    "data": [
+     0,
+     0,
+     5,
+     50,
+     50,
+     77.5,
+     100
+    ]
+   },
+   "chaosEquivalent": 4.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 100,
+    "data": [
+     0,
+     0,
+     5,
+     50,
+     50,
+     77.5,
+     100
+    ]
+   },
+   "detailsId": "timeless-templar-splinter"
+  },
+  {
+   "currencyTypeName": "Crescent Splinter",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 142,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 160,
+    "value": 3.95,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 227
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 31.67,
+    "data": [
+     0,
+     0,
+     23.33,
+     33.33,
+     33.33,
+     33.33,
+     31.67
+    ]
+   },
+   "chaosEquivalent": 3.95,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 31.67,
+    "data": [
+     0,
+     0,
+     23.33,
+     33.33,
+     33.33,
+     33.33,
+     31.67
+    ]
+   },
+   "detailsId": "crescent-splinter"
+  },
+  {
+   "currencyTypeName": "Baran's Crest",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 175,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 57,
+    "value": 3.4,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 67
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 70,
+    "data": [
+     0,
+     0,
+     50,
+     90,
+     0,
+     150,
+     70
+    ]
+   },
+   "chaosEquivalent": 3.4,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 70,
+    "data": [
+     0,
+     0,
+     50,
+     90,
+     0,
+     150,
+     70
+    ]
+   },
+   "detailsId": "barans-crest"
+  },
+  {
+   "currencyTypeName": "Timeless Karui Splinter",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 103,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 175,
+    "value": 3.0,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 305
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 50,
+    "data": [
+     0,
+     0,
+     0,
+     0,
+     5,
+     50,
+     50
+    ]
+   },
+   "chaosEquivalent": 3.0,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 50,
+    "data": [
+     0,
+     0,
+     0,
+     0,
+     5,
+     50,
+     50
+    ]
+   },
+   "detailsId": "timeless-karui-splinter"
+  },
+  {
+   "currencyTypeName": "Fragment of Constriction",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 110,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 37,
+    "value": 1.6,
+    "data_point_count": 1,
+    "includes_secondary": false,
+    "listing_count": 48
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": -68,
+    "data": [
+     0,
+     0,
+     -20,
+     -4,
+     -50,
+     -62.0,
+     -68
+    ]
+   },
+   "chaosEquivalent": 1.6,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": -68,
+    "data": [
+     0,
+     0,
+     -20,
+     -4,
+     -50,
+     -62.0,
+     -68
+    ]
+   },
+   "detailsId": "fragment-of-constriction"
+  },
+  {
+   "currencyTypeName": "Reverent Reliquary Key",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 274,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 28,
+    "value": 1295,
+    "data_point_count": 1,
+    "includes_secondary": true,
+    "listing_count": 29
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 110.5,
+    "data": [
+     0,
+     4.78,
+     null,
+     55.67,
+     67.9,
+     41.63,
+     110.5
+    ]
+   },
+   "chaosEquivalent": 1295,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 110.5,
+    "data": [
+     0,
+     4.78,
+     38.21,
+     55.67,
+     67.9,
+     41.63,
+     110.5
+    ]
+   },
+   "detailsId": "reverent-reliquary-key"
+  },
+  {
+   "currencyTypeName": "Visceral Reliquary Key",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 215,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 17,
+    "value": 979.7,
+    "data_point_count": 1,
+    "includes_secondary": true,
+    "listing_count": 20
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 115.3,
+    "data": [
+     0,
+     42.83,
+     88.53,
+     54.42,
+     74.26,
+     196.4,
+     115.3
+    ]
+   },
+   "chaosEquivalent": 979.7,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 115.3,
+    "data": [
+     0,
+     42.83,
+     88.53,
+     54.42,
+     74.26,
+     196.4,
+     115.3
+    ]
+   },
+   "detailsId": "visceral-reliquary-key"
+  },
+  {
+   "currencyTypeName": "Cosmic Reliquary Key",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 219,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 17,
+    "value": 874.8,
+    "data_point_count": 1,
+    "includes_secondary": true,
+    "listing_count": 18
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 1.6,
+    "data": [
+     0,
+     -21.06,
+     -21.02,
+     null,
+     216.2,
+     59.35,
+     1.6
+    ]
+   },
+   "chaosEquivalent": 874.8,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 1.6,
+    "data": [
+     0,
+     -21.06,
+     -21.02,
+     101.1,
+     216.2,
+     59.35,
+     1.6
+    ]
+   },
+   "detailsId": "cosmic-reliquary-key"
+  },
+  {
+   "currencyTypeName": "Zorath's Eye of the Inevitable",
+   "receive": {
+    "id": 0,
+    "league_id": 415,
+    "pay_currency_id": 1,
+    "get_currency_id": 291,
+    "sample_time_utc": "2026-08-06T14:20:41.4897082Z",
+    "count": 20,
+    "value": 857.3,
+    "data_point_count": 1,
+    "includes_secondary": true,
+    "listing_count": 29
+   },
+   "paySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "receiveSparkLine": {
+    "totalChange": 3075,
+    "data": [
+     0,
+     1217,
+     2185,
+     1622,
+     2443,
+     2929,
+     3075
+    ]
+   },
+   "chaosEquivalent": 857.3,
+   "lowConfidencePaySparkLine": {
+    "totalChange": 0,
+    "data": []
+   },
+   "lowConfidenceReceiveSparkLine": {
+    "totalChange": 3075,
+    "data": [
+     0,
+     1217,
+     2185,
+     1622,
+     2443,
+     2929,
+     3075
+    ]
+   },
+   "detailsId": "zoraths-eye-of-the-inevitable"
+  }
+ ],
+ "currencyDetails": [
+  {
+   "id": 42,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRNaW5vdGF1ciIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/a6307f6cc9/FragmentMinotaur.png",
+   "name": "Fragment of the Minotaur",
+   "tradeId": "minot"
+  },
+  {
+   "id": 103,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9LYXJ1aVNoYXJkIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/e9c55ce439/KaruiShard.png",
+   "name": "Timeless Karui Splinter",
+   "tradeId": "timeless-karui-splinter"
+  },
+  {
+   "id": 106,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGFyU2hhcmQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/1c070c1aa4/TemplarShard.png",
+   "name": "Timeless Templar Splinter",
+   "tradeId": "timeless-templar-splinter"
+  },
+  {
+   "id": 110,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcEd1YXJkaWFuSG9seSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ade615a113/AtlasMapGuardianHoly.png",
+   "name": "Fragment of Constriction",
+   "tradeId": "fragment-of-constriction"
+  },
+  {
+   "id": 114,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyRWxkZXIwMSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/061cd63c5e/UberElder01.png",
+   "name": "Fragment of Terror",
+   "tradeId": "fragment-of-terror"
+  },
+  {
+   "id": 128,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9EZWxpcml1bUZyYWdtZW50IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/92fba984ee/DeliriumFragment.png",
+   "name": "Simulacrum",
+   "tradeId": "simulacrum"
+  },
+  {
+   "id": 142,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXRsYXMvTWF2ZW5LZXlGcmFnbWVudCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/1782453393/MavenKeyFragment.png",
+   "name": "Crescent Splinter",
+   "tradeId": "crescent-splinter"
+  },
+  {
+   "id": 175,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9DcnVzYWRlckZyYWdtZW50IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/83e0f167f2/CrusaderFragment.png",
+   "name": "Baran's Crest",
+   "tradeId": "barans-crest"
+  },
+  {
+   "id": 215,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FYXRlck9mV29ybGRzRm9pbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/b57140936b/EaterOfWorldsFoil.png",
+   "name": "Visceral Reliquary Key",
+   "tradeId": "visceral-reliquary-key"
+  },
+  {
+   "id": 219,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TaGFwZXJGb2lsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/71325272ad/ShaperFoil.png",
+   "name": "Cosmic Reliquary Key",
+   "tradeId": "cosmic-reliquary-key"
+  },
+  {
+   "id": 236,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmFsZG9zUHV6emxlQm94IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/aa5be00d00/ValdosPuzzleBox.png",
+   "name": "Valdo's Puzzle Box",
+   "tradeId": "valdos-puzzle-box"
+  },
+  {
+   "id": 241,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleUNvcnRleCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/210227ccfc/UberBossKeyCortex.png",
+   "name": "Synthesising Fragment",
+   "tradeId": "synthesising-fragment"
+  },
+  {
+   "id": 260,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9DYXRhcmluYVRva2VuIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/0e5b93fca4/CatarinaToken.png",
+   "name": "Syndicate Medallion",
+   "tradeId": "syndicate-medallion"
+  },
+  {
+   "id": 269,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Cb3NzS2V5QnJlcXVlbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/a1df227217/BossKeyBrequel.png",
+   "name": "Hivebrain Gland",
+   "tradeId": "hivebrain-gland"
+  },
+  {
+   "id": 270,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleUluY2FybmF0aW9uT2ZGZWFyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/8f2009d5c6/UberBossKeyIncarnationOfFear.png",
+   "name": "Traumatic Fragment",
+   "tradeId": "traumatic-fragment"
+  },
+  {
+   "id": 274,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9JbmNhcm5hdGlvbk9mRHJlYWRGb2lsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/2a9363e9ba/IncarnationOfDreadFoil.png",
+   "name": "Reverent Reliquary Key",
+   "tradeId": "reverent-reliquary-key"
+  },
+  {
+   "id": 290,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9Cb3NzRW50cmFuY2VLZXlTZWFyY2hpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/57373d7303/BossEntranceKeySearching.png",
+   "name": "Zorath's Eye of Authority",
+   "tradeId": "zoraths-eye-of-authority"
+  },
+  {
+   "id": 291,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9Cb3NzRW50cmFuY2VLZXlSaXZldGVkIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/27cf2f3e81/BossEntranceKeyRiveted.png",
+   "name": "Zorath's Eye of the Inevitable",
+   "tradeId": "zoraths-eye-of-the-inevitable"
+  }
+ ]
+}

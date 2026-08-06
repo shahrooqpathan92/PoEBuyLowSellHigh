@@ -1,0 +1,419 @@
+{
+ "core": {
+  "items": [
+   {
+    "id": "chaos",
+    "name": "Chaos Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+    "category": "Currency",
+    "detailsId": "chaos-orb"
+   },
+   {
+    "id": "divine",
+    "name": "Divine Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+    "category": "Currency",
+    "detailsId": "divine-orb"
+   }
+  ],
+  "rates": {
+   "divine": 0.004947
+  },
+  "primary": "chaos",
+  "secondary": "divine"
+ },
+ "lines": [
+  {
+   "id": "valdos-puzzle-box",
+   "primaryValue": 201.2,
+   "volumePrimaryValue": 1911185,
+   "maxVolumeCurrency": "divine",
+   "maxVolumeRate": 1.0,
+   "sparkline": {
+    "totalChange": 39.44,
+    "data": [
+     6.98,
+     10.08,
+     23.94,
+     36.79,
+     43.84,
+     43.12,
+     39.44
+    ]
+   }
+  },
+  {
+   "id": "syndicate-medallion",
+   "primaryValue": 907.1,
+   "volumePrimaryValue": 378275,
+   "maxVolumeCurrency": "divine",
+   "maxVolumeRate": 0.2228,
+   "sparkline": {
+    "totalChange": 40.21,
+    "data": [
+     21.64,
+     44.6,
+     16.68,
+     14.02,
+     28.52,
+     37.62,
+     40.21
+    ]
+   }
+  },
+  {
+   "id": "simulacrum",
+   "primaryValue": 47.25,
+   "volumePrimaryValue": 127588,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.02116,
+   "sparkline": {
+    "totalChange": 31.43,
+    "data": [
+     0.49,
+     -5.1,
+     23.79,
+     69.18,
+     58.77,
+     56.03,
+     31.43
+    ]
+   }
+  },
+  {
+   "id": "synthesising-fragment",
+   "primaryValue": 12.02,
+   "volumePrimaryValue": 51102,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.08322,
+   "sparkline": {
+    "totalChange": -10.21,
+    "data": [
+     8.83,
+     15.91,
+     33.46,
+     39.29,
+     8.31,
+     -2.26,
+     -10.21
+    ]
+   }
+  },
+  {
+   "id": "traumatic-fragment",
+   "primaryValue": 16.97,
+   "volumePrimaryValue": 32260,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.05893,
+   "sparkline": {
+    "totalChange": 7.11,
+    "data": [
+     -5.25,
+     -12.3,
+     0.32,
+     3.89,
+     25.34,
+     20.62,
+     7.11
+    ]
+   }
+  },
+  {
+   "id": "hivebrain-gland",
+   "primaryValue": 11.62,
+   "volumePrimaryValue": 21238,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.08609,
+   "sparkline": {
+    "totalChange": -68.64,
+    "data": [
+     -18.53,
+     -27.11,
+     -42.49,
+     -59.18,
+     -63.71,
+     -71.59,
+     -68.64
+    ]
+   }
+  },
+  {
+   "id": "ritual-vessel",
+   "primaryValue": 4.49,
+   "volumePrimaryValue": 13576,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.2225,
+   "sparkline": {
+    "totalChange": -54.52,
+    "data": [
+     6.13,
+     31.82,
+     34.24,
+     5.16,
+     -21.22,
+     -46.66,
+     -54.52
+    ]
+   }
+  },
+  {
+   "id": "fragment-of-terror",
+   "primaryValue": 26.63,
+   "volumePrimaryValue": 9330,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.03755,
+   "sparkline": {
+    "totalChange": -23.92,
+    "data": [
+     2.24,
+     0.76,
+     13.58,
+     11.18,
+     -14.42,
+     -31.68,
+     -23.92
+    ]
+   }
+  },
+  {
+   "id": "fragment-of-constriction",
+   "primaryValue": 10.31,
+   "volumePrimaryValue": 6138,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.097,
+   "sparkline": {
+    "totalChange": -42.26,
+    "data": [
+     -4.43,
+     -3.39,
+     -6.85,
+     -9.83,
+     -15.48,
+     -16.63,
+     -42.26
+    ]
+   }
+  },
+  {
+   "id": "minot",
+   "primaryValue": 7.59,
+   "volumePrimaryValue": 5016,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1318,
+   "sparkline": {
+    "totalChange": -18.54,
+    "data": [
+     -18.87,
+     -5.25,
+     -35.55,
+     -45.87,
+     -48.57,
+     -32.24,
+     -18.54
+    ]
+   }
+  },
+  {
+   "id": "barans-crest",
+   "primaryValue": 5.11,
+   "volumePrimaryValue": 3380,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1959,
+   "sparkline": {
+    "totalChange": -29.47,
+    "data": [
+     -11.59,
+     -24.99,
+     -12.86,
+     -21.0,
+     -27.74,
+     -27.88,
+     -29.47
+    ]
+   }
+  },
+  {
+   "id": "crescent-splinter",
+   "primaryValue": 3.33,
+   "volumePrimaryValue": 2869,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3007,
+   "sparkline": {
+    "totalChange": -12.65,
+    "data": [
+     -20.1,
+     -14.4,
+     -15.97,
+     -16.43,
+     -18.27,
+     -24.03,
+     -12.65
+    ]
+   }
+  },
+  {
+   "id": "zoraths-eye-of-authority",
+   "primaryValue": 13.94,
+   "volumePrimaryValue": 2124,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.07171,
+   "sparkline": {
+    "totalChange": -60.86,
+    "data": [
+     -54.46,
+     -75.33,
+     -76.35,
+     -79.17,
+     -42.26,
+     -13.14,
+     -60.86
+    ]
+   }
+  },
+  {
+   "id": "timeless-templar-splinter",
+   "primaryValue": 0.1022,
+   "volumePrimaryValue": 170.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 9.78,
+   "sparkline": {
+    "totalChange": -34.94,
+    "data": [
+     -21.42,
+     10.43,
+     -7.72,
+     28.94,
+     34.34,
+     7.91,
+     -34.94
+    ]
+   }
+  },
+  {
+   "id": "timeless-karui-splinter",
+   "primaryValue": 0.04634,
+   "volumePrimaryValue": 36.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 21.58,
+   "sparkline": {
+    "totalChange": 12.23,
+    "data": [
+     26.78,
+     42.29,
+     167.0,
+     114.7,
+     223.3,
+     108.3,
+     12.23
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "barans-crest",
+   "name": "Baran's Crest",
+   "image": "/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9DcnVzYWRlckZyYWdtZW50Iiwic2NhbGUiOjF9XQ/3e2fecf3bc/CrusaderFragment.png",
+   "category": "Fragments",
+   "detailsId": "barans-crest"
+  },
+  {
+   "id": "crescent-splinter",
+   "name": "Crescent Splinter",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXRsYXMvTWF2ZW5LZXlGcmFnbWVudCIsInNjYWxlIjoxfV0/014d46c630/MavenKeyFragment.png",
+   "category": "Fragments",
+   "detailsId": "crescent-splinter"
+  },
+  {
+   "id": "fragment-of-constriction",
+   "name": "Fragment of Constriction",
+   "image": "/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcEd1YXJkaWFuSG9seSIsInNjYWxlIjoxfV0/b9ef66f983/AtlasMapGuardianHoly.png",
+   "category": "Fragments",
+   "detailsId": "fragment-of-constriction"
+  },
+  {
+   "id": "hivebrain-gland",
+   "name": "Hivebrain Gland",
+   "image": "/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Cb3NzS2V5QnJlcXVlbCIsInNjYWxlIjoxfV0/69f4dc2d20/BossKeyBrequel.png",
+   "category": "Fragments",
+   "detailsId": "hivebrain-gland"
+  },
+  {
+   "id": "ritual-vessel",
+   "name": "Ritual Vessel",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUml0dWFsL0VmZmlneSIsInNjYWxlIjoxfV0/1686de4490/Effigy.png",
+   "category": "Fragments",
+   "detailsId": "ritual-vessel"
+  },
+  {
+   "id": "simulacrum",
+   "name": "Simulacrum",
+   "image": "/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9EZWxpcml1bUZyYWdtZW50Iiwic2NhbGUiOjF9XQ/7f29157183/DeliriumFragment.png",
+   "category": "Fragments",
+   "detailsId": "simulacrum"
+  },
+  {
+   "id": "syndicate-medallion",
+   "name": "Syndicate Medallion",
+   "image": "/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9DYXRhcmluYVRva2VuIiwic2NhbGUiOjF9XQ/e8d8cc5155/CatarinaToken.png",
+   "category": "Fragments",
+   "detailsId": "syndicate-medallion"
+  },
+  {
+   "id": "timeless-karui-splinter",
+   "name": "Timeless Karui Splinter",
+   "image": "/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9LYXJ1aVNoYXJkIiwic2NhbGUiOjF9XQ/dd21055148/KaruiShard.png",
+   "category": "Fragments",
+   "detailsId": "timeless-karui-splinter"
+  },
+  {
+   "id": "timeless-templar-splinter",
+   "name": "Timeless Templar Splinter",
+   "image": "/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGFyU2hhcmQiLCJzY2FsZSI6MX1d/fd3d766dd5/TemplarShard.png",
+   "category": "Fragments",
+   "detailsId": "timeless-templar-splinter"
+  },
+  {
+   "id": "traumatic-fragment",
+   "name": "Traumatic Fragment",
+   "image": "/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleUluY2FybmF0aW9uT2ZGZWFyIiwic2NhbGUiOjF9XQ/cae043624e/UberBossKeyIncarnationOfFear.png",
+   "category": "Fragments",
+   "detailsId": "traumatic-fragment"
+  },
+  {
+   "id": "valdos-puzzle-box",
+   "name": "Valdo's Puzzle Box",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmFsZG9zUHV6emxlQm94Iiwic2NhbGUiOjF9XQ/bed9b1b28b/ValdosPuzzleBox.png",
+   "category": "Fragments",
+   "detailsId": "valdos-puzzle-box"
+  },
+  {
+   "id": "fragment-of-terror",
+   "name": "Fragment of Terror",
+   "image": "/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyRWxkZXIwMSIsInNjYWxlIjoxfV0/322988dd38/UberElder01.png",
+   "category": "Fragments",
+   "detailsId": "fragment-of-terror"
+  },
+  {
+   "id": "minot",
+   "name": "Fragment of the Minotaur",
+   "image": "/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRNaW5vdGF1ciIsInNjYWxlIjoxfV0/e976236f7a/FragmentMinotaur.png",
+   "category": "Fragments",
+   "detailsId": "fragment-of-the-minotaur"
+  },
+  {
+   "id": "synthesising-fragment",
+   "name": "Synthesising Fragment",
+   "image": "/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleUNvcnRleCIsInNjYWxlIjoxfV0/f97fadd4b1/UberBossKeyCortex.png",
+   "category": "Fragments",
+   "detailsId": "synthesising-fragment"
+  },
+  {
+   "id": "zoraths-eye-of-authority",
+   "name": "Zorath's Eye of Authority",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9Cb3NzRW50cmFuY2VLZXlTZWFyY2hpbmciLCJzY2FsZSI6MX1d/73718f7538/BossEntranceKeySearching.png",
+   "category": "Fragments",
+   "detailsId": "zoraths-eye-of-authority"
+  }
+ ]
+}

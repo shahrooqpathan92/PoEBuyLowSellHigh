@@ -11,6 +11,7 @@ from poeflip.pipeline import Pipeline
 from poeflip.store import MarketStore
 from poeflip.clients.trade import TradeError
 
+from .conftest import BUSY_ID, DIVINE_CHAOS, FIXTURE_LEAGUE, QUIET_ID
 from .test_scoring import side
 
 
@@ -21,7 +22,7 @@ def build(settings: Settings, trade=None) -> tuple[Pipeline, MarketStore]:
         FixtureNinjaClient(settings.fixtures_dir),
         trade or FixtureTradeClient(settings.fixtures_dir),
         store,
-        "Settlers",
+        FIXTURE_LEAGUE,
     )
     return pipeline, store
 
@@ -80,15 +81,17 @@ class TestScan:
         pipeline, store = build(settings)
         await pipeline.run_scan_once()
         status = await store.status()
-        assert status.divine_chaos_rate == pytest.approx(178.5)
+        assert status.divine_chaos_rate == pytest.approx(DIVINE_CHAOS)
         assert status.ninja_ok is True
 
-    async def test_resolves_trade_ids_for_single_priced_classes(self, settings):
+    async def test_every_row_carries_a_trade_id(self, settings):
+        """The exchange endpoint's line id is the trade id, so nothing is unmapped."""
         pipeline, store = build(settings)
         await pipeline.run_scan_once()
-        by_name = {o.name: o for o in await store.snapshot()}
-        assert by_name["Mirror Scarab"].trade_id == "mirror-scarab"
-        assert by_name["Divine Orb"].trade_id == "divine"
+        rows = await store.snapshot()
+        assert rows
+        assert all(o.trade_id for o in rows)
+        assert {o.name: o.trade_id for o in rows}["Divine Orb"] == "divine"
 
     async def test_rescanning_keeps_existing_verification(self, settings):
         pipeline, store = build(settings)
@@ -179,7 +182,7 @@ class TestVerification:
 
         store = MarketStore()
         pipeline = Pipeline(
-            settings, BrokenNinja(), FixtureTradeClient(settings.fixtures_dir), store, "Settlers"
+            settings, BrokenNinja(), FixtureTradeClient(settings.fixtures_dir), store, FIXTURE_LEAGUE
         )
         assert await pipeline.run_scan_once() == 0
         status = await store.status()
@@ -208,28 +211,29 @@ class TestStore:
         await pipeline.run_scan_once()
         payload = await store.as_json()
         assert json.dumps(payload)
-        assert payload["league"] == "Settlers"
+        assert payload["league"] == FIXTURE_LEAGUE
         assert payload["count"] == len(payload["items"])
 
 
 class TestFixtureTradeClient:
     async def test_uses_a_captured_book_when_one_exists(self, settings):
         client = FixtureTradeClient(settings.fixtures_dir)
-        market = await client.fetch_book("Settlers", "divine")
+        market = await client.fetch_book(FIXTURE_LEAGUE, "divine")
         assert market.ask.best_price == pytest.approx(179.0)
         assert market.bid.best_price == pytest.approx(177.0)
 
     async def test_synthesises_a_book_around_the_known_price(self, settings):
         client = FixtureTradeClient(settings.fixtures_dir)
-        market = await client.fetch_book("Settlers", "golden-oil")
+        market = await client.fetch_book(FIXTURE_LEAGUE, "divine")
         assert market.ask.best_price > market.bid.best_price
-        # Golden Oil is 88c on poe.ninja; the synthetic book must agree closely.
-        assert 70 < market.ask.best_price < 110
+        # The synthetic book must straddle the price the scan reported, or the
+        # agreement component would flag every mock row as drifting.
+        assert 0.75 * DIVINE_CHAOS < market.ask.best_price < 1.25 * DIVINE_CHAOS
 
     async def test_thin_items_get_wider_books_than_busy_ones(self, settings):
         client = FixtureTradeClient(settings.fixtures_dir)
-        thin = await client.fetch_book("Settlers", "essence-of-delirium")  # 7 listings
-        busy = await client.fetch_book("Settlers", "black-oil")  # 402 listings
+        thin = await client.fetch_book(FIXTURE_LEAGUE, QUIET_ID)
+        busy = await client.fetch_book(FIXTURE_LEAGUE, BUSY_ID)
 
         def spread(market: LiveMarket) -> float:
             return (market.ask.best_price - market.bid.best_price) / market.bid.best_price

@@ -17,19 +17,25 @@ from enum import Enum
 
 
 class NinjaEndpoint(str, Enum):
-    """Which poe.ninja endpoint serves a given item class."""
+    """The two views poe.ninja publishes of the economy.
 
-    CURRENCY = "currencyoverview"
-    ITEM = "itemoverview"
+    ``exchange`` is the bulk-trade market: one price per item, plus how much of
+    it actually changed hands. ``stash`` is the stash-tab listing market, which
+    for currency and fragments reports both sides of the pair and is therefore
+    the only published source of a spread.
+    """
+
+    EXCHANGE = "exchange/current/overview"
+    STASH_CURRENCY = "stash/current/currency/overview"
 
 
 class ItemClass(str, Enum):
     """Bulk-tradeable item classes we scan.
 
-    ``currencyoverview`` classes report both market sides (pay/receive), so they
-    have a usable spread before we ever touch the trade API. ``itemoverview``
-    classes report a single mid price, so their spread is unknown until live
-    verification.
+    Every class appears on the exchange endpoint. Currency and fragments are
+    additionally listed on the stash endpoint, which is where their bid and ask
+    come from; the rest have no published spread until the trade API supplies a
+    live book.
     """
 
     CURRENCY = "Currency"
@@ -40,20 +46,14 @@ class ItemClass(str, Enum):
     FOSSIL = "Fossil"
     RESONATOR = "Resonator"
     DELIRIUM_ORB = "DeliriumOrb"
-    INCUBATOR = "Incubator"
     OMEN = "Omen"
     TATTOO = "Tattoo"
-
-    @property
-    def endpoint(self) -> NinjaEndpoint:
-        if self in (ItemClass.CURRENCY, ItemClass.FRAGMENT):
-            return NinjaEndpoint.CURRENCY
-        return NinjaEndpoint.ITEM
+    DIVINATION_CARD = "DivinationCard"
 
     @property
     def two_sided(self) -> bool:
-        """True when poe.ninja gives us both a buy and a sell price."""
-        return self.endpoint is NinjaEndpoint.CURRENCY
+        """True when poe.ninja publishes both a buy and a sell price."""
+        return self in (ItemClass.CURRENCY, ItemClass.FRAGMENT)
 
 
 DEFAULT_ITEM_CLASSES: tuple[ItemClass, ...] = tuple(ItemClass)
@@ -80,12 +80,16 @@ class NinjaLine:
     details_id: str = ""
     icon: str = ""
     trade_id: str | None = None
-    # Only populated for two-sided (currencyoverview) classes.
+    # Only populated for two-sided classes, from the stash overview.
     ask_chaos: float | None = None
     bid_chaos: float | None = None
     ask_count: int = 0
     bid_count: int = 0
     listing_count: int = 0
+    # Chaos value of everything that actually traded over the sample window.
+    # Revealed demand, which answers "does it sell" far better than counting
+    # how many people are currently asking for it.
+    volume_chaos: float = 0.0
     spark_change: float = 0.0
     low_confidence: bool = False
 
@@ -93,6 +97,13 @@ class NinjaLine:
     def sample_count(self) -> int:
         """Best available proxy for how much evidence backs this price."""
         return max(self.listing_count, self.ask_count + self.bid_count)
+
+    @property
+    def volume_units(self) -> float:
+        """Roughly how many of this item changed hands over the window."""
+        if self.chaos_value <= 0:
+            return 0.0
+        return self.volume_chaos / self.chaos_value
 
     @property
     def paper_spread_pct(self) -> float | None:

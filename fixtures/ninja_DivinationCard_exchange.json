@@ -1,0 +1,404 @@
+{
+ "core": {
+  "items": [
+   {
+    "id": "chaos",
+    "name": "Chaos Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+    "category": "Currency",
+    "detailsId": "chaos-orb"
+   },
+   {
+    "id": "divine",
+    "name": "Divine Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+    "category": "Currency",
+    "detailsId": "divine-orb"
+   }
+  ],
+  "rates": {
+   "divine": 0.004918
+  },
+  "primary": "chaos",
+  "secondary": "divine"
+ },
+ "lines": [
+  {
+   "id": "house-of-mirrors",
+   "primaryValue": 14266,
+   "volumePrimaryValue": 14484870,
+   "maxVolumeCurrency": "divine",
+   "maxVolumeRate": 0.01425,
+   "sparkline": {
+    "totalChange": 5.15,
+    "data": [
+     -3.58,
+     -22.36,
+     -22.75,
+     -3.78,
+     7.64,
+     9.24,
+     5.15
+    ]
+   }
+  },
+  {
+   "id": "the-silly-boy",
+   "primaryValue": 59.28,
+   "volumePrimaryValue": 23978,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.01687,
+   "sparkline": {
+    "totalChange": 55.57,
+    "data": [
+     -27.57,
+     -31.0,
+     -24.08,
+     0.4,
+     32.37,
+     49.55,
+     55.57
+    ]
+   }
+  },
+  {
+   "id": "azyrans-reward",
+   "primaryValue": 6.34,
+   "volumePrimaryValue": 5855,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1576,
+   "sparkline": {
+    "totalChange": -80.09,
+    "data": [
+     -22.51,
+     -51.45,
+     -70.06,
+     -71.17,
+     -73.48,
+     -74.63,
+     -80.09
+    ]
+   }
+  },
+  {
+   "id": "the-shortcut",
+   "primaryValue": 12.66,
+   "volumePrimaryValue": 2210,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.07897,
+   "sparkline": {
+    "totalChange": -21.55,
+    "data": [
+     -16.3,
+     -15.24,
+     -25.54,
+     -29.36,
+     -20.09,
+     -14.78,
+     -21.55
+    ]
+   }
+  },
+  {
+   "id": "the-destination",
+   "primaryValue": 97.67,
+   "volumePrimaryValue": 944.2,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.01024,
+   "sparkline": {
+    "totalChange": 83.28,
+    "data": [
+     -0.42,
+     40.32,
+     41.11,
+     31.54,
+     11.68,
+     41.74,
+     83.28
+    ]
+   }
+  },
+  {
+   "id": "the-lake",
+   "primaryValue": 20.68,
+   "volumePrimaryValue": 479.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.04836,
+   "sparkline": {
+    "totalChange": -11.93,
+    "data": [
+     -46.74,
+     -44.67,
+     -52.12,
+     -52.52,
+     -51.09,
+     -20.29,
+     -11.93
+    ]
+   }
+  },
+  {
+   "id": "costly-curio",
+   "primaryValue": 11.33,
+   "volumePrimaryValue": 204.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.08824,
+   "sparkline": {
+    "totalChange": 85.64,
+    "data": [
+     -0.07,
+     42.27,
+     42.43,
+     -1.45,
+     66.64,
+     101.1,
+     85.64
+    ]
+   }
+  },
+  {
+   "id": "the-rabbits-foot",
+   "primaryValue": 74,
+   "volumePrimaryValue": 86.33,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.01351,
+   "sparkline": {
+    "totalChange": -72.74,
+    "data": [
+     -11.03,
+     -44.93,
+     -67.81,
+     -70.82,
+     -64.56,
+     -58.07,
+     -72.74
+    ]
+   }
+  },
+  {
+   "id": "the-realm",
+   "primaryValue": 1.94,
+   "volumePrimaryValue": 45.33,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.5147,
+   "sparkline": {
+    "totalChange": 54.66,
+    "data": [
+     6.84,
+     -7.02,
+     -2.59,
+     30.51,
+     42.25,
+     34.37,
+     54.66
+    ]
+   }
+  },
+  {
+   "id": "vanity",
+   "primaryValue": 2.91,
+   "volumePrimaryValue": 21.83,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3435,
+   "sparkline": {
+    "totalChange": 69.83,
+    "data": [
+     73.98,
+     37.06,
+     62.59,
+     -31.75,
+     49.85,
+     32.17,
+     69.83
+    ]
+   }
+  },
+  {
+   "id": "the-watcher",
+   "primaryValue": 0.2521,
+   "volumePrimaryValue": 10.17,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 3.97,
+   "sparkline": {
+    "totalChange": -36.98,
+    "data": [
+     23.08,
+     -20.99,
+     -3.76,
+     -33.65,
+     32.71,
+     96.12,
+     -36.98
+    ]
+   }
+  },
+  {
+   "id": "the-mercenary",
+   "primaryValue": 0.5,
+   "volumePrimaryValue": 3.33,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 2,
+   "sparkline": {
+    "totalChange": 33.95,
+    "data": [
+     123.2,
+     291.3,
+     377.5,
+     10.36,
+     11.1,
+     50.69,
+     33.95
+    ]
+   }
+  },
+  {
+   "id": "silence-and-frost",
+   "primaryValue": 3,
+   "volumePrimaryValue": 2.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3333,
+   "sparkline": {
+    "totalChange": -93.42,
+    "data": [
+     -34.13,
+     -53.41,
+     -74.38,
+     -78.7,
+     -77.38,
+     -69.41,
+     -93.42
+    ]
+   }
+  },
+  {
+   "id": "azure-rage",
+   "primaryValue": 1,
+   "volumePrimaryValue": 0.6667,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1,
+   "sparkline": {
+    "totalChange": -48.42,
+    "data": [
+     0,
+     -65.62,
+     32.38,
+     11.75,
+     null,
+     169.6,
+     -48.42
+    ]
+   }
+  },
+  {
+   "id": "the-stormcaller",
+   "primaryValue": 0.5,
+   "volumePrimaryValue": 0.1667,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 2,
+   "sparkline": {
+    "totalChange": 98.01,
+    "data": [
+     -57.68,
+     6.53,
+     -36.46,
+     -9.55,
+     -2.09,
+     -32.18,
+     98.01
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "azure-rage",
+   "name": "Azure Rage",
+   "category": "Cards",
+   "detailsId": "azure-rage"
+  },
+  {
+   "id": "azyrans-reward",
+   "name": "Azyran's Reward",
+   "category": "Cards",
+   "detailsId": "azyrans-reward"
+  },
+  {
+   "id": "house-of-mirrors",
+   "name": "House of Mirrors",
+   "category": "Cards",
+   "detailsId": "house-of-mirrors"
+  },
+  {
+   "id": "silence-and-frost",
+   "name": "Silence and Frost",
+   "category": "Cards",
+   "detailsId": "silence-and-frost"
+  },
+  {
+   "id": "the-mercenary",
+   "name": "The Mercenary",
+   "category": "Cards",
+   "detailsId": "the-mercenary"
+  },
+  {
+   "id": "the-rabbits-foot",
+   "name": "The Rabbit's Foot",
+   "category": "Cards",
+   "detailsId": "the-rabbits-foot"
+  },
+  {
+   "id": "the-realm",
+   "name": "The Realm",
+   "category": "Cards",
+   "detailsId": "the-realm"
+  },
+  {
+   "id": "the-silly-boy",
+   "name": "The Silly Boy",
+   "category": "Cards",
+   "detailsId": "the-silly-boy"
+  },
+  {
+   "id": "the-stormcaller",
+   "name": "The Stormcaller",
+   "category": "Cards",
+   "detailsId": "the-stormcaller"
+  },
+  {
+   "id": "costly-curio",
+   "name": "Costly Curio",
+   "category": "Cards",
+   "detailsId": "costly-curio"
+  },
+  {
+   "id": "the-destination",
+   "name": "The Destination",
+   "category": "Cards",
+   "detailsId": "the-destination"
+  },
+  {
+   "id": "the-lake",
+   "name": "The Lake",
+   "category": "Cards",
+   "detailsId": "the-lake"
+  },
+  {
+   "id": "the-shortcut",
+   "name": "The Shortcut",
+   "category": "Cards",
+   "detailsId": "the-shortcut"
+  },
+  {
+   "id": "the-watcher",
+   "name": "The Watcher",
+   "category": "Cards",
+   "detailsId": "the-watcher"
+  },
+  {
+   "id": "vanity",
+   "name": "Vanity",
+   "category": "Cards",
+   "detailsId": "vanity"
+  }
+ ]
+}

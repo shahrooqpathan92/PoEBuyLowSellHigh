@@ -1,7 +1,0 @@
-{
-  "lines": [
-    { "id": 601, "name": "Skittering Delirium Orb", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Delirium/SkitteringOrb.png", "chaosValue": 19.3, "divineValue": 0.108, "listingCount": 143, "sparkline": { "data": [0, 1.1, 2.3, 3.4, 4.2, 5.1, 6.0], "totalChange": 6.0 }, "detailsId": "skittering-delirium-orb" },
-    { "id": 602, "name": "Blighted Delirium Orb", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Delirium/BlightedOrb.png", "chaosValue": 6.7, "divineValue": 0.038, "listingCount": 211, "sparkline": { "data": [0, -0.3, -0.7, -1.1, -1.5, -1.8, -2.1], "totalChange": -2.1 }, "detailsId": "blighted-delirium-orb" },
-    { "id": 603, "name": "Fine Delirium Orb", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Delirium/FineOrb.png", "chaosValue": 4.1, "divineValue": 0.023, "listingCount": 178, "sparkline": { "data": [0, 0.5, 1.0, 1.6, 2.0, 2.5, 2.9], "totalChange": 2.9 }, "detailsId": "fine-delirium-orb" }
-  ]
-}

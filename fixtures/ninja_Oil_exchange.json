@@ -1,0 +1,419 @@
+{
+ "core": {
+  "items": [
+   {
+    "id": "chaos",
+    "name": "Chaos Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+    "category": "Currency",
+    "detailsId": "chaos-orb"
+   },
+   {
+    "id": "divine",
+    "name": "Divine Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+    "category": "Currency",
+    "detailsId": "divine-orb"
+   }
+  ],
+  "rates": {
+   "divine": 0.004918
+  },
+  "primary": "chaos",
+  "secondary": "divine"
+ },
+ "lines": [
+  {
+   "id": "golden-oil",
+   "primaryValue": 340.9,
+   "volumePrimaryValue": 186630,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.002934,
+   "sparkline": {
+    "totalChange": 61.05,
+    "data": [
+     7.62,
+     4.95,
+     20.39,
+     22.31,
+     37.52,
+     50.36,
+     61.05
+    ]
+   }
+  },
+  {
+   "id": "silver-oil",
+   "primaryValue": 136.4,
+   "volumePrimaryValue": 117088,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.007331,
+   "sparkline": {
+    "totalChange": 70.62,
+    "data": [
+     -1.39,
+     0.57,
+     7.1,
+     11.77,
+     20.43,
+     30.12,
+     70.62
+    ]
+   }
+  },
+  {
+   "id": "tainted-oil",
+   "primaryValue": 334.0,
+   "volumePrimaryValue": 54435,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.002994,
+   "sparkline": {
+    "totalChange": 228.2,
+    "data": [
+     3.38,
+     32.86,
+     60.54,
+     72.99,
+     172.5,
+     218.5,
+     228.2
+    ]
+   }
+  },
+  {
+   "id": "opalescent-oil",
+   "primaryValue": 40.35,
+   "volumePrimaryValue": 39899,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.02478,
+   "sparkline": {
+    "totalChange": 59.59,
+    "data": [
+     -0.43,
+     2.06,
+     11.48,
+     12.18,
+     22.61,
+     31.06,
+     59.59
+    ]
+   }
+  },
+  {
+   "id": "black-oil",
+   "primaryValue": 14.18,
+   "volumePrimaryValue": 27707,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.07051,
+   "sparkline": {
+    "totalChange": 62.55,
+    "data": [
+     -2.95,
+     -2.68,
+     7.0,
+     6.94,
+     15.15,
+     24.23,
+     62.55
+    ]
+   }
+  },
+  {
+   "id": "crimson-oil",
+   "primaryValue": 4.68,
+   "volumePrimaryValue": 9631,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.2137,
+   "sparkline": {
+    "totalChange": 44.36,
+    "data": [
+     -6.89,
+     -4.84,
+     2.75,
+     -8.65,
+     12.73,
+     19.19,
+     44.36
+    ]
+   }
+  },
+  {
+   "id": "prismatic-oil",
+   "primaryValue": 42.79,
+   "volumePrimaryValue": 8230,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.02337,
+   "sparkline": {
+    "totalChange": -20.07,
+    "data": [
+     -15.88,
+     -36.73,
+     -10.27,
+     -9.57,
+     -4.24,
+     16.53,
+     -20.07
+    ]
+   }
+  },
+  {
+   "id": "teal-oil",
+   "primaryValue": 0.7283,
+   "volumePrimaryValue": 911.5,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.37,
+   "sparkline": {
+    "totalChange": 140.1,
+    "data": [
+     2.68,
+     -5.78,
+     3.09,
+     16.53,
+     16.55,
+     42.16,
+     140.1
+    ]
+   }
+  },
+  {
+   "id": "azure-oil",
+   "primaryValue": 0.4099,
+   "volumePrimaryValue": 241.2,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 2.44,
+   "sparkline": {
+    "totalChange": -12.02,
+    "data": [
+     -24.09,
+     -14.21,
+     -1.89,
+     -19.59,
+     -27.98,
+     2.79,
+     -12.02
+    ]
+   }
+  },
+  {
+   "id": "indigo-oil",
+   "primaryValue": 0.4082,
+   "volumePrimaryValue": 214.7,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 2.45,
+   "sparkline": {
+    "totalChange": 25.45,
+    "data": [
+     5.88,
+     8.95,
+     22.19,
+     11.15,
+     24.67,
+     41.57,
+     25.45
+    ]
+   }
+  },
+  {
+   "id": "clear-oil",
+   "primaryValue": 0.08727,
+   "volumePrimaryValue": 152.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 11.46,
+   "sparkline": {
+    "totalChange": 31.76,
+    "data": [
+     -29.89,
+     -12.3,
+     1.73,
+     -10.1,
+     -15.41,
+     -7.31,
+     31.76
+    ]
+   }
+  },
+  {
+   "id": "verdant-oil",
+   "primaryValue": 0.1149,
+   "volumePrimaryValue": 135.8,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 8.7,
+   "sparkline": {
+    "totalChange": 8.7,
+    "data": [
+     6.47,
+     5.5,
+     12.78,
+     17.61,
+     9.2,
+     36.18,
+     8.7
+    ]
+   }
+  },
+  {
+   "id": "amber-oil",
+   "primaryValue": 0.1394,
+   "volumePrimaryValue": 111.3,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 7.17,
+   "sparkline": {
+    "totalChange": 106.5,
+    "data": [
+     5.71,
+     0.51,
+     10.52,
+     19.59,
+     100.4,
+     163.8,
+     106.5
+    ]
+   }
+  },
+  {
+   "id": "sepia-oil",
+   "primaryValue": 0.07828,
+   "volumePrimaryValue": 62.83,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 12.77,
+   "sparkline": {
+    "totalChange": 19.58,
+    "data": [
+     -13.31,
+     -23.52,
+     -2.25,
+     -0.69,
+     -27.61,
+     10.23,
+     19.58
+    ]
+   }
+  },
+  {
+   "id": "reflective-oil",
+   "primaryValue": 2.07,
+   "volumePrimaryValue": 60.5,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.4821,
+   "sparkline": {
+    "totalChange": 25.45,
+    "data": [
+     -6.29,
+     -10.62,
+     -6.51,
+     67.78,
+     60.95,
+     -6.4,
+     25.45
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "azure-oil",
+   "name": "Azure Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9BenVyZU9pbCIsInNjYWxlIjoxfV0/a68235e8e8/AzureOil.png",
+   "category": "Oils",
+   "detailsId": "azure-oil"
+  },
+  {
+   "id": "black-oil",
+   "name": "Black Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9CbGFja09pbCIsInNjYWxlIjoxfV0/ce6830b309/BlackOil.png",
+   "category": "Oils",
+   "detailsId": "black-oil"
+  },
+  {
+   "id": "amber-oil",
+   "name": "Amber Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9BbWJlck9pbCIsInNjYWxlIjoxfV0/bd5ce1adfa/AmberOil.png",
+   "category": "Oils",
+   "detailsId": "amber-oil"
+  },
+  {
+   "id": "clear-oil",
+   "name": "Clear Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9DbGVhck9pbCIsInNjYWxlIjoxfV0/0a7f30cc3b/ClearOil.png",
+   "category": "Oils",
+   "detailsId": "clear-oil"
+  },
+  {
+   "id": "crimson-oil",
+   "name": "Crimson Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9Dcmltc29uT2lsIiwic2NhbGUiOjF9XQ/5e5f62ac0e/CrimsonOil.png",
+   "category": "Oils",
+   "detailsId": "crimson-oil"
+  },
+  {
+   "id": "indigo-oil",
+   "name": "Indigo Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9JbmRpZ29PaWwiLCJzY2FsZSI6MX1d/d11c298ca8/IndigoOil.png",
+   "category": "Oils",
+   "detailsId": "indigo-oil"
+  },
+  {
+   "id": "opalescent-oil",
+   "name": "Opalescent Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9PcGFsZXNjZW50T2lsIiwic2NhbGUiOjF9XQ/abd419a154/OpalescentOil.png",
+   "category": "Oils",
+   "detailsId": "opalescent-oil"
+  },
+  {
+   "id": "reflective-oil",
+   "name": "Reflective Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9NaXJyb3JPaWwiLCJzY2FsZSI6MX1d/eca4a49588/MirrorOil.png",
+   "category": "Oils",
+   "detailsId": "reflective-oil"
+  },
+  {
+   "id": "sepia-oil",
+   "name": "Sepia Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9TZXBpYU9pbCIsInNjYWxlIjoxfV0/9114927bcc/SepiaOil.png",
+   "category": "Oils",
+   "detailsId": "sepia-oil"
+  },
+  {
+   "id": "silver-oil",
+   "name": "Silver Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9TaWx2ZXJPaWwiLCJzY2FsZSI6MX1d/d6ad829c2f/SilverOil.png",
+   "category": "Oils",
+   "detailsId": "silver-oil"
+  },
+  {
+   "id": "golden-oil",
+   "name": "Golden Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9Hb2xkZW5PaWwiLCJzY2FsZSI6MX1d/263a5d73da/GoldenOil.png",
+   "category": "Oils",
+   "detailsId": "golden-oil"
+  },
+  {
+   "id": "prismatic-oil",
+   "name": "Prismatic Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9QcmlzbWF0aWNPaWwiLCJzY2FsZSI6MX1d/271183afbe/PrismaticOil.png",
+   "category": "Oils",
+   "detailsId": "prismatic-oil"
+  },
+  {
+   "id": "tainted-oil",
+   "name": "Tainted Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9WYWFsT2lsIiwic2NhbGUiOjF9XQ/ac4ceb0430/VaalOil.png",
+   "category": "Oils",
+   "detailsId": "tainted-oil"
+  },
+  {
+   "id": "teal-oil",
+   "name": "Teal Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9UZWFsT2lsIiwic2NhbGUiOjF9XQ/d90d65a90b/TealOil.png",
+   "category": "Oils",
+   "detailsId": "teal-oil"
+  },
+  {
+   "id": "verdant-oil",
+   "name": "Verdant Oil",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT2lscy9WZXJkYW50T2lsIiwic2NhbGUiOjF9XQ/efeac217c1/VerdantOil.png",
+   "category": "Oils",
+   "detailsId": "verdant-oil"
+  }
+ ]
+}

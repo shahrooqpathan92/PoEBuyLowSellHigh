@@ -1,0 +1,419 @@
+{
+ "core": {
+  "items": [
+   {
+    "id": "chaos",
+    "name": "Chaos Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+    "category": "Currency",
+    "detailsId": "chaos-orb"
+   },
+   {
+    "id": "divine",
+    "name": "Divine Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+    "category": "Currency",
+    "detailsId": "divine-orb"
+   }
+  ],
+  "rates": {
+   "divine": 0.004947
+  },
+  "primary": "chaos",
+  "secondary": "divine"
+ },
+ "lines": [
+  {
+   "id": "chaos",
+   "primaryValue": 1,
+   "volumePrimaryValue": 20527256,
+   "maxVolumeCurrency": "divine",
+   "maxVolumeRate": 202.1,
+   "sparkline": {
+    "totalChange": -15.37,
+    "data": [
+     -1.62,
+     -0.93,
+     -3.0,
+     -6.03,
+     -9.52,
+     -12.35,
+     -15.37
+    ]
+   }
+  },
+  {
+   "id": "divine",
+   "primaryValue": 202.1,
+   "volumePrimaryValue": 20527256,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.004947,
+   "sparkline": {
+    "totalChange": 18.11,
+    "data": [
+     1.64,
+     0.91,
+     3.11,
+     6.38,
+     10.5,
+     14.04,
+     18.11
+    ]
+   }
+  },
+  {
+   "id": "annul",
+   "primaryValue": 11.57,
+   "volumePrimaryValue": 223441,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.08643,
+   "sparkline": {
+    "totalChange": -14.1,
+    "data": [
+     -14.44,
+     -22.27,
+     -24.92,
+     -19.85,
+     -20.15,
+     -19.75,
+     -14.1
+    ]
+   }
+  },
+  {
+   "id": "exalted",
+   "primaryValue": 2.42,
+   "volumePrimaryValue": 222804,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.4131,
+   "sparkline": {
+    "totalChange": 55.96,
+    "data": [
+     -9.76,
+     -15.34,
+     -26.09,
+     -20.83,
+     -10.97,
+     -4.81,
+     55.96
+    ]
+   }
+  },
+  {
+   "id": "mirror",
+   "primaryValue": 111060,
+   "volumePrimaryValue": 15233759,
+   "maxVolumeCurrency": "divine",
+   "maxVolumeRate": 0.00182,
+   "sparkline": {
+    "totalChange": 50.01,
+    "data": [
+     0.7,
+     1.22,
+     11.91,
+     32.57,
+     47.31,
+     52.2,
+     50.01
+    ]
+   }
+  },
+  {
+   "id": "ancient-orb",
+   "primaryValue": 9.38,
+   "volumePrimaryValue": 255113,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1066,
+   "sparkline": {
+    "totalChange": 15.91,
+    "data": [
+     4.38,
+     -3.86,
+     5.95,
+     7.7,
+     17.52,
+     18.3,
+     15.91
+    ]
+   }
+  },
+  {
+   "id": "alt",
+   "primaryValue": 0.1779,
+   "volumePrimaryValue": 173019,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 5.62,
+   "sparkline": {
+    "totalChange": -2.73,
+    "data": [
+     -4.49,
+     -14.84,
+     -9.87,
+     -4.73,
+     -3.82,
+     -5.07,
+     -2.73
+    ]
+   }
+  },
+  {
+   "id": "veiled-chaos-orb",
+   "primaryValue": 57.46,
+   "volumePrimaryValue": 93280,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.0174,
+   "sparkline": {
+    "totalChange": 239.2,
+    "data": [
+     40.37,
+     60.8,
+     88.97,
+     139.2,
+     218.1,
+     218.7,
+     239.2
+    ]
+   }
+  },
+  {
+   "id": "tainted-catalyst",
+   "primaryValue": 12.83,
+   "volumePrimaryValue": 50438,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.07793,
+   "sparkline": {
+    "totalChange": 212.0,
+    "data": [
+     -4.49,
+     27.12,
+     21.87,
+     121.7,
+     76.28,
+     86.02,
+     212.0
+    ]
+   }
+  },
+  {
+   "id": "mavens-chisel-of-procurement",
+   "primaryValue": 10.07,
+   "volumePrimaryValue": 31471,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.09927,
+   "sparkline": {
+    "totalChange": 19.06,
+    "data": [
+     -19.79,
+     -37.54,
+     -14.59,
+     -5.13,
+     9.56,
+     15.42,
+     19.06
+    ]
+   }
+  },
+  {
+   "id": "alch",
+   "primaryValue": 0.08439,
+   "volumePrimaryValue": 13669,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 11.85,
+   "sparkline": {
+    "totalChange": -38.04,
+    "data": [
+     -17.45,
+     -36.14,
+     -43.67,
+     -46.37,
+     -46.52,
+     -43.76,
+     -38.04
+    ]
+   }
+  },
+  {
+   "id": "noxious-catalyst",
+   "primaryValue": 2.01,
+   "volumePrimaryValue": 8256,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.4979,
+   "sparkline": {
+    "totalChange": 17.4,
+    "data": [
+     -18.13,
+     10.78,
+     -7.73,
+     -8.89,
+     -3.98,
+     -5.39,
+     17.4
+    ]
+   }
+  },
+  {
+   "id": "scrap",
+   "primaryValue": 0.07319,
+   "volumePrimaryValue": 4193,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 13.66,
+   "sparkline": {
+    "totalChange": 19.14,
+    "data": [
+     22.53,
+     9.61,
+     19.28,
+     11.23,
+     16.83,
+     26.54,
+     19.14
+    ]
+   }
+  },
+  {
+   "id": "foulborn-orb-of-augmentation",
+   "primaryValue": 2.48,
+   "volumePrimaryValue": 2410,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.4032,
+   "sparkline": {
+    "totalChange": 6.07,
+    "data": [
+     24.84,
+     0.36,
+     -4.74,
+     -23.05,
+     -6.4,
+     -0.87,
+     6.07
+    ]
+   }
+  },
+  {
+   "id": "transmutation-shard",
+   "primaryValue": 0.5,
+   "volumePrimaryValue": 0.1667,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 2,
+   "sparkline": {
+    "totalChange": -75.0,
+    "data": [
+     0,
+     null,
+     -66.15,
+     -70.83,
+     -80.0,
+     -75.0,
+     -75.0
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "chaos",
+   "name": "Chaos Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+   "category": "Currency",
+   "detailsId": "chaos-orb"
+  },
+  {
+   "id": "divine",
+   "name": "Divine Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+   "category": "Currency",
+   "detailsId": "divine-orb"
+  },
+  {
+   "id": "alch",
+   "name": "Orb of Alchemy",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9SYXJlIiwic2NhbGUiOjF9XQ/0c72cd1d44/CurrencyUpgradeToRare.png",
+   "category": "Currency",
+   "detailsId": "orb-of-alchemy"
+  },
+  {
+   "id": "alt",
+   "name": "Orb of Alteration",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxNYWdpYyIsInNjYWxlIjoxfV0/6308fc8ca2/CurrencyRerollMagic.png",
+   "category": "Currency",
+   "detailsId": "orb-of-alteration"
+  },
+  {
+   "id": "ancient-orb",
+   "name": "Ancient Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jaWVudE9yYiIsInNjYWxlIjoxfV0/83015d0dc9/AncientOrb.png",
+   "category": "Currency",
+   "detailsId": "ancient-orb"
+  },
+  {
+   "id": "annul",
+   "name": "Orb of Annulment",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5udWxsT3JiIiwic2NhbGUiOjF9XQ/0858a418ac/AnnullOrb.png",
+   "category": "Currency",
+   "detailsId": "orb-of-annulment"
+  },
+  {
+   "id": "exalted",
+   "name": "Exalted Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb1JhcmUiLCJzY2FsZSI6MX1d/33f2656aea/CurrencyAddModToRare.png",
+   "category": "Currency",
+   "detailsId": "exalted-orb"
+  },
+  {
+   "id": "scrap",
+   "name": "Armourer's Scrap",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBcm1vdXJRdWFsaXR5Iiwic2NhbGUiOjF9XQ/fc4e26afbc/CurrencyArmourQuality.png",
+   "category": "Currency",
+   "detailsId": "armourers-scrap"
+  },
+  {
+   "id": "foulborn-orb-of-augmentation",
+   "name": "Foulborn Orb of Augmentation",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Gb3VsYm9ybkF1Z21lbnRhdGlvbiIsInNjYWxlIjoxfV0/44a866f879/FoulbornAugmentation.png",
+   "category": "Keepers",
+   "detailsId": "foulborn-orb-of-augmentation"
+  },
+  {
+   "id": "mavens-chisel-of-procurement",
+   "name": "Maven's Chisel of Procurement",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWwxIiwic2NhbGUiOjF9XQ/a21d7d73da/MavenChisel1.png",
+   "category": "Currency",
+   "detailsId": "mavens-chisel-of-procurement"
+  },
+  {
+   "id": "mirror",
+   "name": "Mirror of Kalandra",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lEdXBsaWNhdGUiLCJzY2FsZSI6MX1d/8d7fea29d1/CurrencyDuplicate.png",
+   "category": "Currency",
+   "detailsId": "mirror-of-kalandra"
+  },
+  {
+   "id": "noxious-catalyst",
+   "name": "Noxious Catalyst",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0NoYW9zUGh5c2ljYWxDYXRhbHlzdCIsInNjYWxlIjoxfV0/2b886f8343/ChaosPhysicalCatalyst.png",
+   "category": "Catalysts",
+   "detailsId": "noxious-catalyst"
+  },
+  {
+   "id": "tainted-catalyst",
+   "name": "Tainted Catalyst",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1RhaW50ZWRDYXRhbHlzdCIsInNjYWxlIjoxfV0/5ce364bd70/TaintedCatalyst.png",
+   "category": "Catalysts",
+   "detailsId": "tainted-catalyst"
+  },
+  {
+   "id": "transmutation-shard",
+   "name": "Transmutation Shard",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9NYWdpY1NoYXJkIiwic2NhbGUiOjF9XQ/047a6fc903/CurrencyUpgradeToMagicShard.png",
+   "category": "Currency",
+   "detailsId": "transmutation-shard"
+  },
+  {
+   "id": "veiled-chaos-orb",
+   "name": "Veiled Chaos Orb",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmVpbGVkQ2hhb3NPcmIiLCJzY2FsZSI6MX1d/fd913b89d0/VeiledChaosOrb.png",
+   "category": "Currency",
+   "detailsId": "veiled-chaos-orb"
+  }
+ ]
+}

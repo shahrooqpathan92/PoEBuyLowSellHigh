@@ -1,0 +1,341 @@
+{
+ "core": {
+  "items": [
+   {
+    "id": "chaos",
+    "name": "Chaos Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+    "category": "Currency",
+    "detailsId": "chaos-orb"
+   },
+   {
+    "id": "divine",
+    "name": "Divine Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+    "category": "Currency",
+    "detailsId": "divine-orb"
+   }
+  ],
+  "rates": {
+   "divine": 0.004918
+  },
+  "primary": "chaos",
+  "secondary": "divine"
+ },
+ "lines": [
+  {
+   "id": "omen-of-amelioration",
+   "primaryValue": 90.24,
+   "volumePrimaryValue": 119566,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.01108,
+   "sparkline": {
+    "totalChange": 62.31,
+    "data": [
+     21.09,
+     20.34,
+     31.52,
+     60.77,
+     66.31,
+     61.86,
+     62.31
+    ]
+   }
+  },
+  {
+   "id": "omen-of-fortune",
+   "primaryValue": 4077,
+   "volumePrimaryValue": 65911,
+   "maxVolumeCurrency": "divine",
+   "maxVolumeRate": 0.04987,
+   "sparkline": {
+    "totalChange": 44.37,
+    "data": [
+     29.11,
+     21.15,
+     15.94,
+     17.43,
+     22.59,
+     58.46,
+     44.37
+    ]
+   }
+  },
+  {
+   "id": "omen-of-trichromatism",
+   "primaryValue": 44.88,
+   "volumePrimaryValue": 24350,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.02228,
+   "sparkline": {
+    "totalChange": 102.6,
+    "data": [
+     0.97,
+     19.39,
+     63.36,
+     67.12,
+     65.67,
+     88.42,
+     102.6
+    ]
+   }
+  },
+  {
+   "id": "omen-of-connections",
+   "primaryValue": 213.3,
+   "volumePrimaryValue": 19193,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.004689,
+   "sparkline": {
+    "totalChange": -27.85,
+    "data": [
+     0.59,
+     -23.54,
+     -23.34,
+     -17.67,
+     -20.45,
+     -25.29,
+     -27.85
+    ]
+   }
+  },
+  {
+   "id": "omen-of-brilliance",
+   "primaryValue": 23.44,
+   "volumePrimaryValue": 15434,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.04267,
+   "sparkline": {
+    "totalChange": 64.43,
+    "data": [
+     -7.36,
+     5.12,
+     -12.09,
+     -0.08,
+     -1.93,
+     10.7,
+     64.43
+    ]
+   }
+  },
+  {
+   "id": "omen-of-the-jeweller",
+   "primaryValue": 8.94,
+   "volumePrimaryValue": 2877,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.1118,
+   "sparkline": {
+    "totalChange": 4.91,
+    "data": [
+     13.92,
+     4.94,
+     -6.54,
+     14.54,
+     10.44,
+     20.71,
+     4.91
+    ]
+   }
+  },
+  {
+   "id": "omen-of-return",
+   "primaryValue": 3.0,
+   "volumePrimaryValue": 197.8,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3336,
+   "sparkline": {
+    "totalChange": 46.14,
+    "data": [
+     26.99,
+     29.16,
+     47.49,
+     21.29,
+     30.07,
+     38.96,
+     46.14
+    ]
+   }
+  },
+  {
+   "id": "omen-of-death-dancing",
+   "primaryValue": 2.92,
+   "volumePrimaryValue": 135.2,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3428,
+   "sparkline": {
+    "totalChange": 21.69,
+    "data": [
+     17.44,
+     35.8,
+     38.61,
+     16.3,
+     34.18,
+     42.97,
+     21.69
+    ]
+   }
+  },
+  {
+   "id": "omen-of-deaths-door",
+   "primaryValue": 2.6,
+   "volumePrimaryValue": 29.0,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.3851,
+   "sparkline": {
+    "totalChange": 86.71,
+    "data": [
+     35.46,
+     77.36,
+     29.07,
+     39.92,
+     99.09,
+     51.26,
+     86.71
+    ]
+   }
+  },
+  {
+   "id": "omen-of-the-soul-devourer",
+   "primaryValue": 1.53,
+   "volumePrimaryValue": 22.17,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.6541,
+   "sparkline": {
+    "totalChange": -3.38,
+    "data": [
+     -32.34,
+     -7.62,
+     -1.05,
+     -34.24,
+     14.39,
+     5.9,
+     -3.38
+    ]
+   }
+  },
+  {
+   "id": "omen-of-adrenaline",
+   "primaryValue": 1.36,
+   "volumePrimaryValue": 16.33,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.7347,
+   "sparkline": {
+    "totalChange": 42.81,
+    "data": [
+     24.82,
+     97.59,
+     66.65,
+     56.48,
+     68.0,
+     88.89,
+     42.81
+    ]
+   }
+  },
+  {
+   "id": "omen-of-refreshment",
+   "primaryValue": 1,
+   "volumePrimaryValue": 0.6667,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1,
+   "sparkline": {
+    "totalChange": -15.38,
+    "data": [
+     -18.44,
+     -16.47,
+     15.26,
+     -8.22,
+     76.1,
+     47.15,
+     -15.38
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "omen-of-adrenaline",
+   "name": "Omen of Adrenaline",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb09tZW5zM1llbGxvdyIsInNjYWxlIjoxfV0/3713d430a2/VoodooOmens3Yellow.png",
+   "category": "Ancestor",
+   "detailsId": "omen-of-adrenaline"
+  },
+  {
+   "id": "omen-of-amelioration",
+   "name": "Omen of Amelioration",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb09tZW5zMUJsdWUiLCJzY2FsZSI6MX1d/7af7f24083/VoodooOmens1Blue.png",
+   "category": "Ancestor",
+   "detailsId": "omen-of-amelioration"
+  },
+  {
+   "id": "omen-of-brilliance",
+   "name": "Omen of Brilliance",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb09tZW5zNEJsdWUiLCJzY2FsZSI6MX1d/0fb19e3399/VoodooOmens4Blue.png",
+   "category": "Ancestor",
+   "detailsId": "omen-of-brilliance"
+  },
+  {
+   "id": "omen-of-connections",
+   "name": "Omen of Connections",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb09tZW5zM1B1cnBsZSIsInNjYWxlIjoxfV0/ef5b7d0a85/VoodooOmens3Purple.png",
+   "category": "Ancestor",
+   "detailsId": "omen-of-connections"
+  },
+  {
+   "id": "omen-of-deaths-door",
+   "name": "Omen of Death's Door",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb09tZW5zNFllbGxvdyIsInNjYWxlIjoxfV0/6e22195c5b/VoodooOmens4Yellow.png",
+   "category": "Ancestor",
+   "detailsId": "omen-of-deaths-door"
+  },
+  {
+   "id": "omen-of-fortune",
+   "name": "Omen of Fortune",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb09tZW5zMVB1cnBsZSIsInNjYWxlIjoxfV0/f7558b6e48/VoodooOmens1Purple.png",
+   "category": "Ancestor",
+   "detailsId": "omen-of-fortune"
+  },
+  {
+   "id": "omen-of-refreshment",
+   "name": "Omen of Refreshment",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb09tZW5zMlllbGxvdyIsInNjYWxlIjoxfV0/292381414c/VoodooOmens2Yellow.png",
+   "category": "Ancestor",
+   "detailsId": "omen-of-refreshment"
+  },
+  {
+   "id": "omen-of-return",
+   "name": "Omen of Return",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb09tZW5zMkJsdWUiLCJzY2FsZSI6MX1d/bd2fd8bf5b/VoodooOmens2Blue.png",
+   "category": "Ancestor",
+   "detailsId": "omen-of-return"
+  },
+  {
+   "id": "omen-of-the-soul-devourer",
+   "name": "Omen of the Soul Devourer",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb09tZW5zM0JsdWUiLCJzY2FsZSI6MX1d/00f28b94e2/VoodooOmens3Blue.png",
+   "category": "Ancestor",
+   "detailsId": "omen-of-the-soul-devourer"
+  },
+  {
+   "id": "omen-of-trichromatism",
+   "name": "Omen of Trichromatism",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb09tZW5zNFB1cnBsZSIsInNjYWxlIjoxfV0/cc40d87dcb/VoodooOmens4Purple.png",
+   "category": "Ancestor",
+   "detailsId": "omen-of-trichromatism"
+  },
+  {
+   "id": "omen-of-death-dancing",
+   "name": "Omen of Death-dancing",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb09tZW5zMVllbGxvdyIsInNjYWxlIjoxfV0/cbc6367481/VoodooOmens1Yellow.png",
+   "category": "Ancestor",
+   "detailsId": "omen-of-death-dancing"
+  },
+  {
+   "id": "omen-of-the-jeweller",
+   "name": "Omen of the Jeweller",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb09tZW5zMlB1cnBsZSIsInNjYWxlIjoxfV0/220fd7098d/VoodooOmens2Purple.png",
+   "category": "Ancestor",
+   "detailsId": "omen-of-the-jeweller"
+  }
+ ]
+}

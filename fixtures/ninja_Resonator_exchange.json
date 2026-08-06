@@ -1,0 +1,133 @@
+{
+ "core": {
+  "items": [
+   {
+    "id": "chaos",
+    "name": "Chaos Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+    "category": "Currency",
+    "detailsId": "chaos-orb"
+   },
+   {
+    "id": "divine",
+    "name": "Divine Orb",
+    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+    "category": "Currency",
+    "detailsId": "divine-orb"
+   }
+  ],
+  "rates": {
+   "divine": 0.004918
+  },
+  "primary": "chaos",
+  "secondary": "divine"
+ },
+ "lines": [
+  {
+   "id": "prime-chaotic-resonator",
+   "primaryValue": 227.5,
+   "volumePrimaryValue": 68848,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.004396,
+   "sparkline": {
+    "totalChange": 42.39,
+    "data": [
+     -1.4,
+     15.48,
+     21.27,
+     62.64,
+     59.85,
+     59.26,
+     42.39
+    ]
+   }
+  },
+  {
+   "id": "primitive-chaotic-resonator",
+   "primaryValue": 0.8023,
+   "volumePrimaryValue": 11654,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 1.25,
+   "sparkline": {
+    "totalChange": -26.23,
+    "data": [
+     -27.12,
+     -21.9,
+     -22.03,
+     -20.67,
+     -25.75,
+     -24.43,
+     -26.23
+    ]
+   }
+  },
+  {
+   "id": "powerful-chaotic-resonator",
+   "primaryValue": 1.01,
+   "volumePrimaryValue": 2548,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 0.9903,
+   "sparkline": {
+    "totalChange": 113.9,
+    "data": [
+     22.81,
+     40.68,
+     120.6,
+     144.2,
+     186.6,
+     124.8,
+     113.9
+    ]
+   }
+  },
+  {
+   "id": "potent-chaotic-resonator",
+   "primaryValue": 0.3402,
+   "volumePrimaryValue": 727.3,
+   "maxVolumeCurrency": "chaos",
+   "maxVolumeRate": 2.94,
+   "sparkline": {
+    "totalChange": 90.11,
+    "data": [
+     51.98,
+     74.17,
+     51.3,
+     62.09,
+     56.57,
+     87.55,
+     90.11
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "potent-chaotic-resonator",
+   "name": "Potent Chaotic Resonator",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMngxQSIsInNjYWxlIjoxfV0/bee1bcfe36/Reroll2x1A.png",
+   "category": "Delve",
+   "detailsId": "potent-chaotic-resonator"
+  },
+  {
+   "id": "powerful-chaotic-resonator",
+   "name": "Powerful Chaotic Resonator",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMngyQSIsInNjYWxlIjoxfV0/80b90b6b94/Reroll2x2A.png",
+   "category": "Delve",
+   "detailsId": "powerful-chaotic-resonator"
+  },
+  {
+   "id": "prime-chaotic-resonator",
+   "name": "Prime Chaotic Resonator",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMngyQyIsInNjYWxlIjoxfV0/c624d45072/Reroll2x2C.png",
+   "category": "Delve",
+   "detailsId": "prime-chaotic-resonator"
+  },
+  {
+   "id": "primitive-chaotic-resonator",
+   "name": "Primitive Chaotic Resonator",
+   "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMXgxQSIsInNjYWxlIjoxfV0/9c7dcd6158/Reroll1x1A.png",
+   "category": "Delve",
+   "detailsId": "primitive-chaotic-resonator"
+  }
+ ]
+}
