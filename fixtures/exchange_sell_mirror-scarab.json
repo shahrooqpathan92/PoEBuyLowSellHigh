@@ -1,0 +1,43 @@
+{
+  "id": "sell-mirror-scarab-fixture",
+  "complexity": null,
+  "total": 3,
+  "result": {
+    "e1": {
+      "id": "e1",
+      "listing": {
+        "indexed": "2024-09-01T09:30:00Z",
+        "account": { "name": "ScarabBuyer_1", "online": { "league": "Settlers" }, "lastCharacterName": "Whiskey" },
+        "offers": [
+          { "exchange": { "currency": "mirror-scarab", "amount": 1, "whisper": "@Whiskey sell" },
+            "item": { "currency": "chaos", "amount": 122, "stock": 610, "id": "n1", "whisper": "122 Chaos Orb" } }
+        ],
+        "whisper": "@Whiskey Hi"
+      }
+    },
+    "e2": {
+      "id": "e2",
+      "listing": {
+        "indexed": "2024-09-01T10:05:00Z",
+        "account": { "name": "ScarabBuyer_2", "online": { "league": "Settlers" }, "lastCharacterName": "Xray" },
+        "offers": [
+          { "exchange": { "currency": "mirror-scarab", "amount": 1, "whisper": "@Xray sell" },
+            "item": { "currency": "chaos", "amount": 120, "stock": 1200, "id": "n2", "whisper": "120 Chaos Orb" } }
+        ],
+        "whisper": "@Xray Hi"
+      }
+    },
+    "e3": {
+      "id": "e3",
+      "listing": {
+        "indexed": "2024-09-01T11:15:00Z",
+        "account": { "name": "ScarabBuyer_3", "online": { "league": "Settlers" }, "lastCharacterName": "Yankee" },
+        "offers": [
+          { "exchange": { "currency": "mirror-scarab", "amount": 1, "whisper": "@Yankee sell" },
+            "item": { "currency": "chaos", "amount": 118, "stock": 472, "id": "n3", "whisper": "118 Chaos Orb" } }
+        ],
+        "whisper": "@Yankee Hi"
+      }
+    }
+  }
+}

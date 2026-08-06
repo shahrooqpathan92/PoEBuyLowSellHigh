@@ -1,0 +1,11 @@
+{
+  "lines": [
+    { "id": 301, "name": "Mirror Scarab", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Scarabs/MirrorScarab.png", "chaosValue": 145.2, "divineValue": 0.813, "listingCount": 11, "sparkline": { "data": [0, 3.1, 6.8, 9.4, 12.1, 15.5, 18.9], "totalChange": 18.9 }, "lowConfidenceSparkline": { "data": [0, 3.1, 6.8, 9.4, 12.1, 15.5, 18.9], "totalChange": 18.9 }, "detailsId": "mirror-scarab" },
+    { "id": 302, "name": "Gilded Divination Scarab", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Scarabs/DivinationScarabGilded.png", "chaosValue": 62.4, "divineValue": 0.35, "listingCount": 143, "sparkline": { "data": [0, 1.2, 2.1, 3.4, 4.1, 4.9, 5.6], "totalChange": 5.6 }, "detailsId": "gilded-divination-scarab" },
+    { "id": 303, "name": "Winged Divination Scarab", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Scarabs/DivinationScarabWinged.png", "chaosValue": 218.0, "divineValue": 1.221, "listingCount": 67, "sparkline": { "data": [0, -1.1, -2.4, -3.2, -4.0, -4.8, -5.4], "totalChange": -5.4 }, "detailsId": "winged-divination-scarab" },
+    { "id": 304, "name": "Bestiary Scarab", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Scarabs/BestiaryScarab.png", "chaosValue": 8.4, "divineValue": 0.047, "listingCount": 287, "sparkline": { "data": [0, 0.4, 0.9, 1.1, 1.5, 1.8, 2.2], "totalChange": 2.2 }, "detailsId": "bestiary-scarab" },
+    { "id": 305, "name": "Sulphite Scarab", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Scarabs/SulphiteScarab.png", "chaosValue": 3.6, "divineValue": 0.02, "listingCount": 412, "sparkline": { "data": [0, -0.2, -0.5, -0.9, -1.2, -1.4, -1.7], "totalChange": -1.7 }, "detailsId": "sulphite-scarab" },
+    { "id": 306, "name": "Harbinger Scarab", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Scarabs/HarbingerScarab.png", "chaosValue": 27.9, "divineValue": 0.156, "listingCount": 96, "sparkline": { "data": [0, 2.4, 5.1, 7.8, 10.2, 12.9, 15.4], "totalChange": 15.4 }, "detailsId": "harbinger-scarab" },
+    { "id": 307, "name": "Titanic Scarab", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Scarabs/TitanicScarab.png", "chaosValue": 0.3, "divineValue": 0.002, "listingCount": 508, "sparkline": { "data": [0, 0.1, 0.0, 0.1, 0.2, 0.1, 0.2], "totalChange": 0.2 }, "detailsId": "titanic-scarab" }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "lines": [
+    { "id": 501, "name": "Golden Oil", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Oils/GoldenOil.png", "chaosValue": 88.0, "divineValue": 0.493, "listingCount": 124, "sparkline": { "data": [0, 2.1, 4.4, 6.2, 8.1, 9.8, 11.7], "totalChange": 11.7 }, "detailsId": "golden-oil" },
+    { "id": 502, "name": "Silver Oil", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Oils/SilverOil.png", "chaosValue": 21.4, "divineValue": 0.12, "listingCount": 189, "sparkline": { "data": [0, 0.7, 1.4, 2.1, 2.7, 3.2, 3.8], "totalChange": 3.8 }, "detailsId": "silver-oil" },
+    { "id": 503, "name": "Opalescent Oil", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Oils/OpalescentOil.png", "chaosValue": 12.6, "divineValue": 0.071, "listingCount": 156, "sparkline": { "data": [0, -0.4, -1.1, -1.7, -2.2, -2.6, -3.1], "totalChange": -3.1 }, "detailsId": "opalescent-oil" },
+    { "id": 504, "name": "Black Oil", "icon": "https://web.poecdn.com/image/Art/2DItems/Currency/Oils/BlackOil.png", "chaosValue": 1.9, "divineValue": 0.011, "listingCount": 402, "sparkline": { "data": [0, 0.1, 0.3, 0.2, 0.4, 0.5, 0.6], "totalChange": 0.6 }, "detailsId": "black-oil" }
+  ]
+}

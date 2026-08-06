@@ -1,0 +1,73 @@
+{
+  "result": [
+    {
+      "id": "Currency",
+      "label": "Currency",
+      "entries": [
+        { "id": "chaos", "text": "Chaos Orb", "image": "Art/2DItems/Currency/CurrencyRerollRare.png" },
+        { "id": "divine", "text": "Divine Orb", "image": "Art/2DItems/Currency/CurrencyModValues.png" },
+        { "id": "exalted", "text": "Exalted Orb", "image": "Art/2DItems/Currency/CurrencyAddModToRare.png" },
+        { "id": "annul", "text": "Orb of Annulment", "image": "Art/2DItems/Currency/AnnullOrb.png" },
+        { "id": "vaal", "text": "Vaal Orb", "image": "Art/2DItems/Currency/VaalOrb.png" },
+        { "id": "alt", "text": "Orb of Alteration", "image": "Art/2DItems/Currency/CurrencyRerollMagic.png" },
+        { "id": "ancient-orb", "text": "Ancient Orb", "image": "Art/2DItems/Currency/AncientOrb.png" },
+        { "id": "orb-of-unmaking", "text": "Orb of Unmaking", "image": "Art/2DItems/Currency/UnmakingOrb.png" },
+        { "id": "veiled-chaos-orb", "text": "Veiled Chaos Orb", "image": "Art/2DItems/Currency/VeiledChaosOrb.png" },
+        { "id": "awakened-sextant", "text": "Awakened Sextant", "image": "Art/2DItems/Currency/Sextant4.png" }
+      ]
+    },
+    {
+      "id": "Fragments",
+      "label": "Fragments",
+      "entries": [
+        { "id": "divine-vessel", "text": "Divine Vessel", "image": "Art/2DItems/Currency/DivineVessel.png" },
+        { "id": "simulacrum-splinter", "text": "Simulacrum Splinter", "image": "Art/2DItems/Currency/Splinter.png" },
+        { "id": "timeless-karui-splinter", "text": "Timeless Karui Splinter", "image": "Art/2DItems/Currency/KaruiSplinter.png" },
+        { "id": "sacrifice-at-midnight", "text": "Sacrifice at Midnight", "image": "Art/2DItems/Maps/SacrificeMidnight.png" }
+      ]
+    },
+    {
+      "id": "Scarabs",
+      "label": "Scarabs",
+      "entries": [
+        { "id": "mirror-scarab", "text": "Mirror Scarab", "image": "Art/2DItems/Currency/Scarabs/MirrorScarab.png" },
+        { "id": "gilded-divination-scarab", "text": "Gilded Divination Scarab", "image": "Art/2DItems/Currency/Scarabs/DivinationScarabGilded.png" },
+        { "id": "winged-divination-scarab", "text": "Winged Divination Scarab", "image": "Art/2DItems/Currency/Scarabs/DivinationScarabWinged.png" },
+        { "id": "bestiary-scarab", "text": "Bestiary Scarab", "image": "Art/2DItems/Currency/Scarabs/BestiaryScarab.png" },
+        { "id": "sulphite-scarab", "text": "Sulphite Scarab", "image": "Art/2DItems/Currency/Scarabs/SulphiteScarab.png" },
+        { "id": "harbinger-scarab", "text": "Harbinger Scarab", "image": "Art/2DItems/Currency/Scarabs/HarbingerScarab.png" },
+        { "id": "titanic-scarab", "text": "Titanic Scarab", "image": "Art/2DItems/Currency/Scarabs/TitanicScarab.png" }
+      ]
+    },
+    {
+      "id": "Essences",
+      "label": "Essences",
+      "entries": [
+        { "id": "deafening-essence-of-hatred", "text": "Deafening Essence of Hatred", "image": "Art/2DItems/Currency/Essence/HatredDeafening.png" },
+        { "id": "deafening-essence-of-contempt", "text": "Deafening Essence of Contempt", "image": "Art/2DItems/Currency/Essence/ContemptDeafening.png" },
+        { "id": "essence-of-horror", "text": "Essence of Horror", "image": "Art/2DItems/Currency/Essence/Horror.png" },
+        { "id": "essence-of-delirium", "text": "Essence of Delirium", "image": "Art/2DItems/Currency/Essence/Delirium.png" },
+        { "id": "shrieking-essence-of-zeal", "text": "Shrieking Essence of Zeal", "image": "Art/2DItems/Currency/Essence/ZealShrieking.png" }
+      ]
+    },
+    {
+      "id": "Oils",
+      "label": "Oils",
+      "entries": [
+        { "id": "golden-oil", "text": "Golden Oil", "image": "Art/2DItems/Currency/Oils/GoldenOil.png" },
+        { "id": "silver-oil", "text": "Silver Oil", "image": "Art/2DItems/Currency/Oils/SilverOil.png" },
+        { "id": "opalescent-oil", "text": "Opalescent Oil", "image": "Art/2DItems/Currency/Oils/OpalescentOil.png" },
+        { "id": "black-oil", "text": "Black Oil", "image": "Art/2DItems/Currency/Oils/BlackOil.png" }
+      ]
+    },
+    {
+      "id": "DeliriumOrbs",
+      "label": "Delirium Orbs",
+      "entries": [
+        { "id": "skittering-delirium-orb", "text": "Skittering Delirium Orb", "image": "Art/2DItems/Currency/Delirium/SkitteringOrb.png" },
+        { "id": "blighted-delirium-orb", "text": "Blighted Delirium Orb", "image": "Art/2DItems/Currency/Delirium/BlightedOrb.png" },
+        { "id": "fine-delirium-orb", "text": "Fine Delirium Orb", "image": "Art/2DItems/Currency/Delirium/FineOrb.png" }
+      ]
+    }
+  ]
+}

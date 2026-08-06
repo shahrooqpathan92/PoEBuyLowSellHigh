@@ -1,0 +1,67 @@
+{
+  "id": "buy-mirror-scarab-fixture",
+  "complexity": null,
+  "total": 11,
+  "result": {
+    "d1": {
+      "id": "d1",
+      "listing": {
+        "indexed": "2024-09-01T10:10:00Z",
+        "account": { "name": "ScarabSeller_1", "online": { "league": "Settlers" }, "lastCharacterName": "Romeo" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 138, "whisper": "@Romeo buy" },
+            "item": { "currency": "mirror-scarab", "amount": 1, "stock": 1, "id": "m1", "whisper": "1 Mirror Scarab" } }
+        ],
+        "whisper": "@Romeo Hi"
+      }
+    },
+    "d2": {
+      "id": "d2",
+      "listing": {
+        "indexed": "2024-09-01T10:40:00Z",
+        "account": { "name": "ScarabSeller_2", "online": { "league": "Settlers" }, "lastCharacterName": "Sierra" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 142, "whisper": "@Sierra buy" },
+            "item": { "currency": "mirror-scarab", "amount": 1, "stock": 2, "id": "m2", "whisper": "1 Mirror Scarab" } }
+        ],
+        "whisper": "@Sierra Hi"
+      }
+    },
+    "d3": {
+      "id": "d3",
+      "listing": {
+        "indexed": "2024-09-01T11:20:00Z",
+        "account": { "name": "ScarabSeller_3", "online": { "league": "Settlers" }, "lastCharacterName": "Tango" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 145, "whisper": "@Tango buy" },
+            "item": { "currency": "mirror-scarab", "amount": 1, "stock": 3, "id": "m3", "whisper": "1 Mirror Scarab" } }
+        ],
+        "whisper": "@Tango Hi"
+      }
+    },
+    "d4": {
+      "id": "d4",
+      "listing": {
+        "indexed": "2024-09-01T11:45:00Z",
+        "account": { "name": "ScarabSeller_4", "online": { "league": "Settlers" }, "lastCharacterName": "Uniform" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 148, "whisper": "@Uniform buy" },
+            "item": { "currency": "mirror-scarab", "amount": 1, "stock": 5, "id": "m4", "whisper": "1 Mirror Scarab" } }
+        ],
+        "whisper": "@Uniform Hi"
+      }
+    },
+    "d5": {
+      "id": "d5",
+      "listing": {
+        "indexed": "2024-09-01T11:52:00Z",
+        "account": { "name": "ScarabSeller_5", "online": { "league": "Settlers" }, "lastCharacterName": "Victor" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 155, "whisper": "@Victor buy" },
+            "item": { "currency": "mirror-scarab", "amount": 1, "stock": 2, "id": "m5", "whisper": "1 Mirror Scarab" } }
+        ],
+        "whisper": "@Victor Hi"
+      }
+    }
+  }
+}

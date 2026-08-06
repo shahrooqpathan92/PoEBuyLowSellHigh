@@ -1,0 +1,13 @@
+{
+  "economyLeagues": [
+    { "name": "Settlers", "displayName": "Settlers", "url": "settlers", "indexed": true },
+    { "name": "Hardcore Settlers", "displayName": "Hardcore Settlers", "url": "hardcore-settlers", "indexed": true },
+    { "name": "Standard", "displayName": "Standard", "url": "standard", "indexed": true },
+    { "name": "Hardcore", "displayName": "Hardcore", "url": "hardcore", "indexed": true }
+  ],
+  "oldEconomyLeagues": [
+    { "name": "Necropolis", "displayName": "Necropolis", "url": "necropolis", "indexed": true }
+  ],
+  "snapshotVersions": [],
+  "buildLeagues": []
+}

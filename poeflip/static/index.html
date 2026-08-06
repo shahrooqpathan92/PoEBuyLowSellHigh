@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PoE Buy Low / Sell High</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23c8aa6e'/%3E%3Cpath d='M8 3.5l3 4H5z' fill='%2312100e'/%3E%3Crect x='7' y='7.5' width='2' height='5' fill='%2312100e'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Buy Low <span class="sep">/</span> Sell High</h1>
+      <span class="league" id="league">&mdash;</span>
+      <span class="badge mock" id="mock-badge" hidden>MOCK DATA</span>
+    </div>
+    <div class="meta">
+      <div class="meta-item">
+        <span class="label">Divine</span>
+        <span class="value" id="divine-rate">&mdash;</span>
+      </div>
+      <div class="meta-item">
+        <span class="label">Verified</span>
+        <span class="value" id="verified-count">&mdash;</span>
+      </div>
+      <div class="meta-item">
+        <span class="label">Scanned</span>
+        <span class="value" id="scanned-count">&mdash;</span>
+      </div>
+      <div class="meta-item">
+        <span class="label">Rate limit</span>
+        <span class="value" id="rate-limit">&mdash;</span>
+      </div>
+      <div class="meta-item">
+        <span class="label">Updated</span>
+        <span class="value" id="updated">&mdash;</span>
+      </div>
+      <button id="unit-toggle" class="unit-toggle" type="button" title="Switch price display">in chaos</button>
+    </div>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <section class="filters">
+    <input type="search" id="f-search" placeholder="Search item&hellip;" autocomplete="off" />
+    <label>Min grade
+      <select id="f-grade">
+        <option value="0">any</option>
+        <option value="35">D+</option>
+        <option value="50" selected>C+</option>
+        <option value="65">B+</option>
+        <option value="80">A</option>
+      </select>
+    </label>
+    <label>Min margin %
+      <input type="number" id="f-margin" value="0" step="1" />
+    </label>
+    <label>Max buy price
+      <input type="number" id="f-maxprice" placeholder="any" step="1" />
+    </label>
+    <label>Class
+      <select id="f-class"><option value="">all</option></select>
+    </label>
+    <label class="check"><input type="checkbox" id="f-verified" checked /> verified only</label>
+    <span class="row-count" id="row-count"></span>
+  </section>
+
+  <main>
+    <table id="grid">
+      <thead>
+        <tr>
+          <th data-sort="name" class="left">Item</th>
+          <th data-sort="item_class" class="left">Class</th>
+          <th data-sort="chaos_value">Mid</th>
+          <th data-sort="buy_price">Buy at</th>
+          <th data-sort="sell_price">Sell at</th>
+          <th data-sort="patient_margin_chaos">Patient &Delta;</th>
+          <th data-sort="patient_margin_pct" class="sorted-desc">Patient %</th>
+          <th data-sort="instant_margin_pct">Instant %</th>
+          <th data-sort="confidence">Confidence</th>
+          <th data-sort="bid_listings">Buyers</th>
+          <th data-sort="demand_units">Demand</th>
+          <th data-sort="stock_buyable">Stock</th>
+          <th data-sort="verified_at">Age</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="empty" id="empty" hidden>Nothing matches these filters yet. The first live
+      verifications take a few minutes to trickle in under the trade API rate limit.</p>
+  </main>
+
+  <footer>
+    <p><strong>Patient</strong> assumes you post your own buy and sell orders just inside the
+    best ones and wait. <strong>Instant</strong> assumes you cross the spread in both directions
+    right now, which is usually a loss &mdash; that is the spread working against you.
+    Confidence answers <em>does it really sell</em>: it is driven mostly by how many people are
+    actively buying, not by how big the margin looks.</p>
+    <p class="fineprint">Read-only tool. It never sends whispers, lists items, or automates
+    trades &mdash; you still do all of that yourself in game.</p>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

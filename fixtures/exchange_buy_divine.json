@@ -1,0 +1,67 @@
+{
+  "id": "buy-divine-fixture",
+  "complexity": null,
+  "total": 465,
+  "result": {
+    "a1": {
+      "id": "a1",
+      "listing": {
+        "indexed": "2024-09-01T11:58:00Z",
+        "account": { "name": "TradeBot_A", "online": { "league": "Settlers" }, "lastCharacterName": "Alpha" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 179, "whisper": "@Alpha Hi, I'd like to buy your 1 Divine Orb for my 179 Chaos Orb" },
+            "item": { "currency": "divine", "amount": 1, "stock": 8, "id": "i1", "whisper": "1 Divine Orb" } }
+        ],
+        "whisper": "@Alpha Hi"
+      }
+    },
+    "a2": {
+      "id": "a2",
+      "listing": {
+        "indexed": "2024-09-01T11:59:00Z",
+        "account": { "name": "TradeBot_B", "online": { "league": "Settlers" }, "lastCharacterName": "Bravo" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 180, "whisper": "@Bravo buy" },
+            "item": { "currency": "divine", "amount": 1, "stock": 15, "id": "i2", "whisper": "1 Divine Orb" } }
+        ],
+        "whisper": "@Bravo Hi"
+      }
+    },
+    "a3": {
+      "id": "a3",
+      "listing": {
+        "indexed": "2024-09-01T11:59:30Z",
+        "account": { "name": "TradeBot_C", "online": { "league": "Settlers" }, "lastCharacterName": "Charlie" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 362, "whisper": "@Charlie buy" },
+            "item": { "currency": "divine", "amount": 2, "stock": 30, "id": "i3", "whisper": "2 Divine Orb" } }
+        ],
+        "whisper": "@Charlie Hi"
+      }
+    },
+    "a4": {
+      "id": "a4",
+      "listing": {
+        "indexed": "2024-09-01T12:00:00Z",
+        "account": { "name": "TradeBot_D", "online": { "league": "Settlers" }, "lastCharacterName": "Delta" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 182, "whisper": "@Delta buy" },
+            "item": { "currency": "divine", "amount": 1, "stock": 40, "id": "i4", "whisper": "1 Divine Orb" } }
+        ],
+        "whisper": "@Delta Hi"
+      }
+    },
+    "a5": {
+      "id": "a5",
+      "listing": {
+        "indexed": "2024-09-01T12:00:10Z",
+        "account": { "name": "TradeBot_E", "online": { "league": "Settlers" }, "lastCharacterName": "Echo" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 185, "whisper": "@Echo buy" },
+            "item": { "currency": "divine", "amount": 1, "stock": 100, "id": "i5", "whisper": "1 Divine Orb" } }
+        ],
+        "whisper": "@Echo Hi"
+      }
+    }
+  }
+}

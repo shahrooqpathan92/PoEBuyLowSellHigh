@@ -1,0 +1,56 @@
+# Copy to config.toml and edit. Every key can also be set as an environment
+# variable with a POEFLIP_ prefix, e.g. POEFLIP_TOP_N=30, and the environment
+# wins over this file.
+
+# Leave league unset to auto-detect the current challenge league.
+# league = "Settlers"
+
+# The trade API expects a way to contact whoever is running the client.
+contact_email = "you@example.com"
+
+# Optional. Raises your trade API rate limit. Treat it like a password: it is a
+# session cookie for your account. Find it in your browser's cookies for
+# pathofexile.com after logging in.
+# poesessid = "..."
+
+# How many candidates get live order-book verification. Higher means broader
+# coverage but each item refreshes less often, because the rate limit is fixed.
+top_n = 20
+
+# Seconds between poe.ninja sweeps, and how old a live check may get before it
+# is refreshed.
+ninja_interval = 300
+verify_stale = 600
+
+# The trade size margins are computed for. Prices are depth-weighted over this
+# much chaos, so they reflect what you would really pay to move that volume.
+budget_chaos = 200
+
+# Ignore items cheaper than this. Flipping 0.1c items is not worth the clicks.
+min_unit_value = 0.5
+# Optional ceiling if you do not want to see flips you cannot afford.
+# max_unit_value = 500
+
+# Fraction of every advertised rate-limit window to actually use.
+safety_factor = 0.8
+
+host = "127.0.0.1"
+port = 8080
+
+# Confidence scoring. Weights sum to 100; everything else is a threshold.
+# Retune these as a league matures and liquidity changes.
+[scoring]
+w_sell_liquidity = 25    # how many people are buying -- "does it really sell"
+w_buy_liquidity = 15     # how many people are selling -- can you build a stock
+w_depth = 15             # units of demand near the best price
+w_spread_sanity = 10     # is this spread plausible or a mispricing artefact
+w_agreement = 10         # does the live book agree with poe.ninja
+w_trend = 10             # is the price crashing or spiking
+w_data_quality = 15      # how much evidence is behind poe.ninja's number
+
+sell_listings_target = 15
+buy_listings_target = 20
+cap_one_sided_listings = 3
+cap_one_sided_score = 40
+cap_unverified_score = 60
+cap_stale_score = 70

@@ -1,0 +1,67 @@
+{
+  "id": "sell-divine-fixture",
+  "complexity": null,
+  "total": 388,
+  "result": {
+    "b1": {
+      "id": "b1",
+      "listing": {
+        "indexed": "2024-09-01T11:57:00Z",
+        "account": { "name": "Buyer_A", "online": { "league": "Settlers" }, "lastCharacterName": "Foxtrot" },
+        "offers": [
+          { "exchange": { "currency": "divine", "amount": 1, "whisper": "@Foxtrot sell" },
+            "item": { "currency": "chaos", "amount": 177, "stock": 3540, "id": "j1", "whisper": "177 Chaos Orb" } }
+        ],
+        "whisper": "@Foxtrot Hi"
+      }
+    },
+    "b2": {
+      "id": "b2",
+      "listing": {
+        "indexed": "2024-09-01T11:58:00Z",
+        "account": { "name": "Buyer_B", "online": { "league": "Settlers" }, "lastCharacterName": "Golf" },
+        "offers": [
+          { "exchange": { "currency": "divine", "amount": 1, "whisper": "@Golf sell" },
+            "item": { "currency": "chaos", "amount": 176, "stock": 1760, "id": "j2", "whisper": "176 Chaos Orb" } }
+        ],
+        "whisper": "@Golf Hi"
+      }
+    },
+    "b3": {
+      "id": "b3",
+      "listing": {
+        "indexed": "2024-09-01T11:58:30Z",
+        "account": { "name": "Buyer_C", "online": { "league": "Settlers" }, "lastCharacterName": "Hotel" },
+        "offers": [
+          { "exchange": { "currency": "divine", "amount": 2, "whisper": "@Hotel sell" },
+            "item": { "currency": "chaos", "amount": 350, "stock": 5250, "id": "j3", "whisper": "350 Chaos Orb" } }
+        ],
+        "whisper": "@Hotel Hi"
+      }
+    },
+    "b4": {
+      "id": "b4",
+      "listing": {
+        "indexed": "2024-09-01T11:59:00Z",
+        "account": { "name": "Buyer_D", "online": { "league": "Settlers" }, "lastCharacterName": "India" },
+        "offers": [
+          { "exchange": { "currency": "divine", "amount": 1, "whisper": "@India sell" },
+            "item": { "currency": "chaos", "amount": 173, "stock": 8650, "id": "j4", "whisper": "173 Chaos Orb" } }
+        ],
+        "whisper": "@India Hi"
+      }
+    },
+    "b5": {
+      "id": "b5",
+      "listing": {
+        "indexed": "2024-09-01T11:59:40Z",
+        "account": { "name": "Buyer_E", "online": { "league": "Settlers" }, "lastCharacterName": "Juliet" },
+        "offers": [
+          { "exchange": { "currency": "divine", "amount": 1, "whisper": "@Juliet sell" },
+            "item": { "currency": "chaos", "amount": 170, "stock": 17000, "id": "j5", "whisper": "170 Chaos Orb" } }
+        ],
+        "whisper": "@Juliet Hi"
+      }
+    }
+  }
+}

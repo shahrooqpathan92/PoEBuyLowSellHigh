@@ -1,0 +1,91 @@
+{
+  "id": "bait-fixture",
+  "complexity": null,
+  "total": 7,
+  "result": {
+    "c0": {
+      "id": "c0",
+      "listing": {
+        "indexed": "2024-09-01T09:00:00Z",
+        "account": { "name": "Baiter", "online": { "league": "Settlers" }, "lastCharacterName": "Kilo" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 5, "whisper": "@Kilo buy" },
+            "item": { "currency": "widget", "amount": 1, "stock": 1, "id": "k0", "whisper": "1 Widget" } }
+        ],
+        "whisper": "@Kilo Hi"
+      }
+    },
+    "c1": {
+      "id": "c1",
+      "listing": {
+        "indexed": "2024-09-01T11:50:00Z",
+        "account": { "name": "Seller_1", "online": { "league": "Settlers" }, "lastCharacterName": "Lima" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 95, "whisper": "@Lima buy" },
+            "item": { "currency": "widget", "amount": 1, "stock": 4, "id": "k1", "whisper": "1 Widget" } }
+        ],
+        "whisper": "@Lima Hi"
+      }
+    },
+    "c2": {
+      "id": "c2",
+      "listing": {
+        "indexed": "2024-09-01T11:52:00Z",
+        "account": { "name": "Seller_2", "online": { "league": "Settlers" }, "lastCharacterName": "Mike" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 98, "whisper": "@Mike buy" },
+            "item": { "currency": "widget", "amount": 1, "stock": 6, "id": "k2", "whisper": "1 Widget" } }
+        ],
+        "whisper": "@Mike Hi"
+      }
+    },
+    "c3": {
+      "id": "c3",
+      "listing": {
+        "indexed": "2024-09-01T11:54:00Z",
+        "account": { "name": "Seller_3", "online": { "league": "Settlers" }, "lastCharacterName": "November" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 100, "whisper": "@November buy" },
+            "item": { "currency": "widget", "amount": 1, "stock": 10, "id": "k3", "whisper": "1 Widget" } }
+        ],
+        "whisper": "@November Hi"
+      }
+    },
+    "c4": {
+      "id": "c4",
+      "listing": {
+        "indexed": "2024-09-01T11:55:00Z",
+        "account": { "name": "Seller_4", "online": { "league": "Settlers" }, "lastCharacterName": "Oscar" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 101, "whisper": "@Oscar buy" },
+            "item": { "currency": "widget", "amount": 1, "stock": 8, "id": "k4", "whisper": "1 Widget" } }
+        ],
+        "whisper": "@Oscar Hi"
+      }
+    },
+    "c5": {
+      "id": "c5",
+      "listing": {
+        "indexed": "2024-09-01T11:56:00Z",
+        "account": { "name": "Seller_5", "online": { "league": "Settlers" }, "lastCharacterName": "Papa" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 103, "whisper": "@Papa buy" },
+            "item": { "currency": "widget", "amount": 1, "stock": 12, "id": "k5", "whisper": "1 Widget" } }
+        ],
+        "whisper": "@Papa Hi"
+      }
+    },
+    "c6": {
+      "id": "c6",
+      "listing": {
+        "indexed": "2024-09-01T11:57:00Z",
+        "account": { "name": "Seller_6", "online": { "league": "Settlers" }, "lastCharacterName": "Quebec" },
+        "offers": [
+          { "exchange": { "currency": "chaos", "amount": 105, "whisper": "@Quebec buy" },
+            "item": { "currency": "widget", "amount": 1, "stock": 20, "id": "k6", "whisper": "1 Widget" } }
+        ],
+        "whisper": "@Quebec Hi"
+      }
+    }
+  }
+}
